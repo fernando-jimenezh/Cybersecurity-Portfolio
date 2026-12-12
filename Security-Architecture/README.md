@@ -2,7 +2,7 @@
 
 [← Portafolio](../README.md)
 
-**Estado:** línea de desarrollo profesional. No representa un cargo de arquitecto ya obtenido ni certificaciones.
+**Estado:** línea de desarrollo profesional. No acredita el ejercicio formal de un cargo de arquitecto ni la obtención de certificaciones.
 
 El objetivo es evolucionar desde la implementación técnica hacia el diseño fundamentado de soluciones de seguridad, relacionando necesidades del negocio, requisitos, amenazas, controles y validación.
 
@@ -17,7 +17,7 @@ El objetivo es evolucionar desde la implementación técnica hacia el diseño fu
 1. Contexto, alcance y necesidades.
 2. Activos, dependencias y límites de confianza.
 3. Requisitos y escenarios de riesgo.
-4. Alternativas y decisiones justificadas (ADR).
+4. Alternativas y registros de decisiones de arquitectura (Architecture Decision Records, ADR).
 5. Vistas lógicas y controles.
 6. Criterios de aceptación, evidencia, limitaciones y riesgo residual.
 

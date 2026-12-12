@@ -6,8 +6,8 @@ Esta sección conserva las investigaciones defensivas y los proyectos de automat
   <a href="../README.md"><strong>← Portafolio</strong></a> ·
   <a href="AI-Security-Automation/README.md"><strong>AI Security Automation</strong></a> ·
   <a href="Case-Studies/README.md"><strong>Case Studies</strong></a> ·
-  <a href="Windows-Investigations/README.md"><strong>Windows</strong></a> ·
-  <a href="Detection-Rules/README.md"><strong>Detection</strong></a> ·
+  <a href="Windows-Investigations/README.md"><strong>Windows Investigations</strong></a> ·
+  <a href="Detection-Rules/README.md"><strong>Detection Rules</strong></a> ·
   <a href="Threat-Hunting-Reports/README.md"><strong>Threat Hunting</strong></a>
 </p>
 
@@ -19,7 +19,7 @@ Para la organización transversal de evidencias de ingeniería, consulta [Securi
 
 ### AI Security Automation
 
-Proyectos orientados a integrar IA local con operaciones técnicas de forma controlada, utilizando agentes, APIs, validación de parámetros, ejecución autorizada, auditoría y parsers determinísticos.
+Proyectos orientados a integrar IA local con operaciones técnicas de forma controlada, utilizando agentes, API, validación de parámetros, ejecución autorizada, auditoría y analizadores deterministas (parsers).
 
 | ID | Proyecto | Capacidades demostradas |
 |---|---|---|
@@ -49,10 +49,10 @@ Case Study (CS)
 
 Los prefijos representan distintas capas de análisis del mismo entorno:
 
-- **WI** — análisis técnico de eventos, procesos y telemetría Windows.
-- **DR** — validación de lógica de detección y comportamiento del SIEM.
+- **WI** — análisis técnico de eventos, procesos y telemetría de Windows.
+- **DR** — validación de la lógica de detección y comportamiento del SIEM.
 - **TH** — investigación proactiva para ampliar contexto y alcance.
-- **CS** — caso integral que reúne evidencia, análisis, riesgo, timeline y conclusiones.
+- **CS** — caso integral que reúne evidencia, análisis, riesgo, cronología y conclusiones.
 - **AI** — proyectos de IA aplicada, automatización segura y orquestación técnica.
 
 ## Casos destacados
@@ -120,7 +120,7 @@ No todos los escenarios necesitan producir todas las piezas. Solo se publica doc
 
 ## Estándar documental
 
-Los casos deben incluir, cuando aplique:
+Los casos deben incluir, cuando corresponda:
 
 - resumen ejecutivo;
 - objetivo y alcance;
@@ -130,7 +130,7 @@ Los casos deben incluir, cuando aplique:
 - análisis técnico;
 - Detection Validation;
 - Threat Hunting;
-- MITRE ATT&CK mapping;
+- mapeo de técnicas de MITRE ATT&CK;
 - evaluación de riesgo;
 - recomendaciones;
 - lecciones aprendidas;
@@ -144,8 +144,8 @@ Los proyectos de IA y automatización deben documentar además:
 - separación entre razonamiento y ejecución;
 - controles de autorización;
 - validación de entradas;
-- auditoría y timeouts;
-- parsing y resultados estructurados;
+- auditoría y tiempos de espera máximos (timeouts);
+- análisis sintáctico (parsing) y resultados estructurados;
 - limitaciones;
 - criterios de protección de información sensible.
 
