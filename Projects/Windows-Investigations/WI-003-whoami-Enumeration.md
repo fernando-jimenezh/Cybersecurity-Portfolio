@@ -1,6 +1,8 @@
-# WI-003 - whoami Enumeration
+# WI-003 — whoami Enumeration
 
-## Executive Summary
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
+
+## Resumen ejecutivo
 
 Durante las actividades de monitoreo del laboratorio se investigó la ejecución del comando **whoami**, una utilidad nativa de Windows utilizada para identificar el usuario bajo el cual se está ejecutando una sesión.
 
@@ -10,24 +12,24 @@ La investigación permitió validar la telemetría generada por Sysmon, confirma
 
 ---
 
-# Objective
+## Objetivo
 
 Investigar la ejecución del comando **whoami**, validar la telemetría generada por Sysmon y analizar la información disponible para un analista SOC durante una investigación inicial.
 
 ---
 
-# Environment
+## Entorno
 
-| Component | Value |
+| Componente | Valor |
 |-----------|-------|
-| Operating System | Windows 11 |
+| Sistema operativo | Windows 11 |
 | SIEM | Wazuh 4.14.5 |
-| Telemetry | Sysmon |
-| Hypervisor | VirtualBox |
+| Telemetría | Sysmon |
+| Hipervisor | VirtualBox |
 
 ---
 
-# Scenario
+## Escenario
 
 Como parte de una prueba controlada del laboratorio se ejecutó el comando:
 
@@ -39,15 +41,15 @@ El objetivo fue generar evidencia que permitiera validar el registro del proceso
 
 ---
 
-# Evidence
+## Evidencia
 
-## Executed Command
+### Comando ejecutado
 
 ```cmd
 whoami
 ```
 
-## Process Information
+### Información del proceso
 
 | Field | Value |
 |--------|-------|
@@ -65,7 +67,7 @@ whoami
 
 ---
 
-# Technical Analysis
+## Análisis técnico
 
 Sysmon registró correctamente la creación del proceso **whoami.exe** mediante el **Event ID 1 (Process Create)**.
 
@@ -97,9 +99,9 @@ Este tipo de análisis permite reconstruir la secuencia completa de ejecución d
 
 ---
 
-# SOC Analyst Assessment
+## Evaluación de seguridad
 
-## Is this activity malicious?
+### ¿La actividad es maliciosa?
 
 No necesariamente.
 
@@ -107,7 +109,7 @@ El comando **whoami** es utilizado frecuentemente por administradores para verif
 
 Sin embargo, también es una de las primeras herramientas utilizadas durante la fase de reconocimiento de un atacante.
 
-## Relevant Indicators
+### Indicadores relevantes
 
 - Ejecución de whoami.exe.
 - Parent Process: cmd.exe.
@@ -115,32 +117,32 @@ Sin embargo, también es una de las primeras herramientas utilizadas durante la 
 - Integridad High.
 - Telemetría registrada por Sysmon.
 
-## Analyst Decision
+### Decisión de análisis
 
-Como Analista SOC N1, la actividad no debe clasificarse automáticamente como maliciosa.
+En una investigación inicial, la actividad no debe clasificarse automáticamente como maliciosa.
 
 La decisión correcta consiste en validar el contexto de ejecución y correlacionar el evento con otras actividades del mismo usuario o endpoint antes de cerrar el caso.
 
 ---
 
-# MITRE ATT&CK
+## MITRE ATT&CK
 
-| Tactic | Technique |
+| Táctica | Técnica |
 |----------|-----------|
 | Discovery | T1033 - System Owner/User Discovery |
 
 ---
 
-# Lessons Learned
+## Lecciones aprendidas
 
-- Sysmon registra completamente la ejecución de herramientas nativas de Windows.
+- Sysmon proporciona telemetría de creación de procesos cuando la configuración permite registrarlos.
 - La relación Parent-Child Process aporta contexto fundamental durante una investigación.
 - Herramientas administrativas legítimas también pueden utilizarse durante actividades ofensivas.
 - La correlación de procesos permite reconstruir la línea temporal de ejecución.
 
 ---
 
-# Conclusions
+## Conclusiones
 
 La investigación confirmó que Sysmon y Wazuh registran información suficiente para reconstruir la ejecución del comando **whoami**.
 
@@ -150,16 +152,16 @@ La evidencia obtenida constituye una base sólida para futuras investigaciones r
 
 ---
 
-# References
+## Referencias
 
 - Microsoft Sysmon
 - MITRE ATT&CK – T1033
 
 ---
 
-# Related Projects
+## Proyectos relacionados
 
-- TH-003 – Windows Discovery Commands
-- DR-003 – Detect whoami Enumeration
-- CS-003 – Windows Discovery Investigation
-- WI-002 – cmd Execution
+- [TH-003 — Windows Discovery Commands](../Threat-Hunting-Reports/TH-003-Windows-Discovery-Commands.md)
+- [DR-003 — Detect whoami Enumeration](../Detection-Rules/DR-003-Detect-whoami-Enumeration.md)
+- [CS-003 — Windows Discovery Investigation](../Case-Studies/CS-003-Windows-Discovery-Investigation.md)
+- [WI-002 — cmd Execution](../Windows-Investigations/WI-002-cmd-Execution.md)

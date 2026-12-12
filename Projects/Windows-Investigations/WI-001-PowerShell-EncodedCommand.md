@@ -1,5 +1,7 @@
 # WI-001 — PowerShell EncodedCommand
 
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
+
 ## Resumen
 
 Se investigó la ejecución de **PowerShell** utilizando el parámetro **`-EncodedCommand`** con el objetivo de validar la telemetría generada por **Sysmon** y su posterior recolección en **Wazuh SIEM**.
@@ -135,6 +137,6 @@ Esta evidencia constituye la línea base del escenario. La segunda prueba valida
 
 ## Proyectos relacionados
 
-- **DR-001** — Validate Wazuh Rule 92057 — PowerShell EncodedCommand.
-- **TH-001** — Threat Hunting: PowerShell EncodedCommand.
-- **CS-001** — PowerShell EncodedCommand Investigation.
+- [DR-001 — Validate Wazuh Rule 92057 — PowerShell EncodedCommand](../Detection-Rules/DR-001-Validate-Wazuh-Rule-92057-PowerShell-EncodedCommand.md).
+- [TH-001 — Threat Hunting: PowerShell EncodedCommand](../Threat-Hunting-Reports/TH-001-PowerShell-EncodedCommand.md).
+- [CS-001 — PowerShell EncodedCommand Investigation](../Case-Studies/CS-001-Investigation-PowerShell-EncodedCommand.md).

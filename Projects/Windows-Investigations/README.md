@@ -1,5 +1,7 @@
 # Windows Investigations
 
+[← Proyectos](../README.md)
+
 ## Descripción
 
 La carpeta **Windows Investigations** reúne las investigaciones técnicas realizadas sobre eventos de seguridad generados en sistemas **Windows**, utilizando la telemetría recopilada por **Wazuh SIEM**, **Sysmon** y **Windows Event Logs**.
@@ -8,7 +10,13 @@ Cada investigación documenta el proceso de análisis aplicado para comprender e
 
 ---
 
-# Objetivos
+## Investigaciones publicadas
+
+- [WI-001 — PowerShell EncodedCommand](WI-001-PowerShell-EncodedCommand.md).
+- [WI-002 — cmd.exe Execution](WI-002-cmd-Execution.md).
+- [WI-003 — whoami Enumeration](WI-003-whoami-Enumeration.md).
+
+## Objetivos
 
 Esta sección tiene como finalidad:
 
@@ -21,7 +29,7 @@ Esta sección tiene como finalidad:
 
 ---
 
-# Alcance
+## Alcance
 
 Las investigaciones podrán incluir escenarios relacionados con:
 
@@ -44,27 +52,27 @@ Cada caso será documentado de forma independiente.
 
 ---
 
-# Metodología
+## Metodología
 
 Todas las investigaciones seguirán una metodología uniforme para garantizar consistencia y facilitar su comprensión.
 
-## Estructura
+### Estructura
 
-- Resumen Ejecutivo.
+- Resumen ejecutivo.
 - Objetivo.
 - Escenario.
-- Fuente de Información.
+- Fuente de información.
 - Análisis.
 - Hallazgos.
 - Evaluación.
 - Conclusión.
 - Mapeo MITRE ATT&CK.
-- Competencias Desarrolladas.
-- Lecciones Aprendidas.
+- Competencias desarrolladas.
+- Lecciones aprendidas.
 
 ---
 
-# Fuentes de Información
+## Fuentes de información
 
 Las investigaciones podrán utilizar información proveniente de:
 
@@ -80,7 +88,7 @@ Las investigaciones podrán utilizar información proveniente de:
 
 ---
 
-# Tipos de Investigaciones
+## Tipos de investigaciones
 
 Algunos ejemplos de investigaciones que formarán parte de esta sección son:
 
@@ -99,6 +107,6 @@ Cada investigación será documentada de forma independiente y basada en eventos
 
 ---
 
-# Objetivo del Portafolio
+## Objetivo del portafolio
 
 Las investigaciones documentadas en esta sección representan la aplicación práctica de los conocimientos adquiridos durante el desarrollo del laboratorio, permitiendo demostrar experiencia en el análisis de eventos, validación de alertas e investigación de incidentes en sistemas Windows.

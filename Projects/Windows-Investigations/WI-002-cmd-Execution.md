@@ -1,43 +1,45 @@
-# WI-002 - cmd Execution
+# WI-002 — cmd Execution
+
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
 
 ## Resumen
 
 Se investigó la ejecución de **Windows Command Prompt (cmd.exe)** iniciada desde **PowerShell**, con el objetivo de validar la telemetría generada por Sysmon y su posterior procesamiento por Wazuh SIEM.
 
-Durante la investigación se analizaron los eventos de creación de procesos, la relación entre el proceso padre e hijo y la alerta generada por la regla nativa de Wazuh asociada a este comportamiento.
+Durante la investigación se analizaron los eventos de creación de procesos, la relación entre los procesos padre e hijo y la alerta generada por la regla nativa de Wazuh asociada a este comportamiento.
 
 ---
 
-# Objetivo
+## Objetivo
 
 - Validar la generación de telemetría mediante Sysmon.
 - Confirmar la recepción de eventos en Wazuh SIEM.
 - Analizar la relación entre PowerShell y cmd.exe.
 - Verificar la detección mediante reglas nativas de Wazuh.
-- Identificar información útil para una investigación SOC.
+- Identificar información útil para una investigación de seguridad.
 
 ---
 
-# Entorno
+## Entorno
 
 | Componente | Valor |
 |------------|-------|
-| Sistema Operativo | Windows 11 |
+| Sistema operativo | Windows 11 |
 | SIEM | Wazuh 4.14.5 |
 | Telemetría | Sysmon |
 | Hipervisor | VirtualBox |
 
 ---
 
-# Evidencia
+## Evidencia
 
-## Comando ejecutado
+### Comando ejecutado
 
 ```powershell
 cmd.exe
 ```
 
-## Evento identificado
+### Evento identificado
 
 | Campo | Valor |
 |--------|-------|
@@ -54,7 +56,7 @@ cmd.exe
 
 ---
 
-# Hallazgos
+## Hallazgos
 
 Durante la investigación se confirmó que:
 
@@ -66,7 +68,7 @@ Durante la investigación se confirmó que:
 
 ---
 
-# Análisis
+## Análisis
 
 La ejecución de `cmd.exe` desde PowerShell es un comportamiento frecuente tanto en actividades administrativas como durante distintas fases de un ataque.
 
@@ -78,13 +80,13 @@ Por este motivo, el contexto de ejecución y la correlación con otros eventos r
 
 ---
 
-# Evaluación del Analista
+## Evaluación del analista
 
-## ¿La actividad es normal?
+### ¿La actividad es normal?
 
 No es posible determinarlo únicamente con la evidencia disponible.
 
-## Indicadores relevantes
+### Indicadores relevantes
 
 - PowerShell inició un proceso `cmd.exe`.
 - Sysmon registró la creación del proceso mediante Event ID 1.
@@ -92,13 +94,13 @@ No es posible determinarlo únicamente con la evidencia disponible.
 - La actividad fue detectada por una regla nativa de Wazuh.
 - No se observaron evidencias adicionales que indiquen compromiso del sistema.
 
-## Decisión
+### Decisión
 
-Como Analista SOC N1, documentaría la evidencia disponible, validaría si la ejecución corresponde a una actividad administrativa autorizada y revisaría eventos relacionados antes de cerrar el caso o escalar la investigación.
+En una investigación inicial, documentaría la evidencia disponible, validaría si la ejecución corresponde a una actividad administrativa autorizada y revisaría eventos relacionados antes de cerrar el caso o escalar la investigación.
 
 ---
 
-# MITRE ATT&CK
+## MITRE ATT&CK
 
 | Táctica | Técnica |
 |----------|----------|
@@ -106,7 +108,7 @@ Como Analista SOC N1, documentaría la evidencia disponible, validaría si la ej
 
 ---
 
-# Regla Wazuh Detectada
+## Regla de Wazuh activada
 
 | Campo | Valor |
 |--------|-------|
@@ -118,10 +120,17 @@ La alerta fue generada automáticamente por el ruleset nativo de Wazuh al detect
 
 ---
 
-# Conclusiones
+## Conclusiones
 
 La investigación confirmó que Sysmon y Wazuh registran información suficiente para reconstruir la ejecución de `cmd.exe` iniciada desde PowerShell, incluyendo el proceso padre, el proceso hijo, el usuario responsable, el nivel de integridad y la línea de ejecución.
 
 Asimismo, se verificó que Wazuh incorpora la regla nativa **92004**, capaz de detectar este comportamiento sin necesidad de desarrollar reglas personalizadas.
 
 La evidencia obtenida constituye una base sólida para investigaciones posteriores relacionadas con ejecución de comandos, análisis de procesos y actividades de Threat Hunting dentro de un entorno Windows monitoreado por Wazuh.
+
+
+## Proyectos relacionados
+
+- [CS-002 — Suspicious Command Prompt](../Case-Studies/CS-002-Suspicious-Command-Prompt-Investigation.md).
+- [DR-002 — Wazuh Rule 92004](../Detection-Rules/DR-002-Validate-Wazuh-Rule-92004-PowerShell-Spawning-Command-Prompt.md).
+- [TH-002 — LOLBins Activity](../Threat-Hunting-Reports/TH-002-LOLBins-Activity.md).
