@@ -1,5 +1,7 @@
 # Case Studies
 
+[← Proyectos](../README.md)
+
 ## Descripción
 
 La carpeta **Case Studies** reúne investigaciones técnicas desarrolladas sobre escenarios reales o simulados dentro del laboratorio de ciberseguridad.
@@ -10,7 +12,13 @@ El objetivo es demostrar la capacidad de análisis, razonamiento técnico y docu
 
 ---
 
-# Objetivos
+## Casos publicados
+
+- [CS-001 — PowerShell EncodedCommand](CS-001-Investigation-PowerShell-EncodedCommand.md).
+- [CS-002 — Suspicious Command Prompt](CS-002-Suspicious-Command-Prompt-Investigation.md).
+- [CS-003 — Windows Discovery](CS-003-Windows-Discovery-Investigation.md).
+
+## Objetivos
 
 Los **Case Studies** tienen como finalidad:
 
@@ -23,7 +31,7 @@ Los **Case Studies** tienen como finalidad:
 
 ---
 
-# Alcance
+## Alcance
 
 Cada investigación puede estar relacionada con:
 
@@ -40,29 +48,29 @@ Cada investigación puede estar relacionada con:
 
 ---
 
-# Metodología
+## Metodología
 
 Todos los casos documentados seguirán una estructura uniforme.
 
-## Estructura del Caso
+### Estructura del caso
 
-- Resumen Ejecutivo.
+- Resumen ejecutivo.
 - Objetivo.
 - Escenario.
-- Fuente de Información.
+- Fuente de información.
 - Análisis.
 - Hallazgos.
 - Evaluación.
 - Conclusión.
 - Mapeo MITRE ATT&CK.
-- Competencias Desarrolladas.
-- Lecciones Aprendidas.
+- Competencias desarrolladas.
+- Lecciones aprendidas.
 
 Esta metodología permite mantener consistencia entre todas las investigaciones realizadas dentro del laboratorio.
 
 ---
 
-# Fuentes de Información
+## Fuentes de información
 
 Las investigaciones podrán utilizar información proveniente de:
 
@@ -71,14 +79,14 @@ Las investigaciones podrán utilizar información proveniente de:
 - Sysmon.
 - Windows Event Logs.
 - auditd.
-- Journalctl.
+- `journalctl`.
 - PowerShell Logging.
 - Bash.
 - Logs del sistema operativo.
 
 ---
 
-# Tipos de Investigaciones
+## Tipos de investigaciones
 
 Algunos ejemplos de investigaciones que formarán parte de esta sección son:
 
@@ -97,7 +105,7 @@ Cada caso será documentado de forma independiente.
 
 ---
 
-# Objetivo del Portafolio
+## Objetivo del portafolio
 
 Los **Case Studies** representan la aplicación práctica de los conocimientos adquiridos durante el desarrollo del laboratorio.
 

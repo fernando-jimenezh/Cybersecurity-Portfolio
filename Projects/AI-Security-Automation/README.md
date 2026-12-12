@@ -62,11 +62,11 @@ Análisis asistido por IA
 - Linux-based execution runner.
 - Parameter validation.
 - Tool allowlisting.
-- Timeouts y auditing.
+- Timeouts y auditoría.
 - Deterministic parsing.
 - Structured technical outputs.
 - AI-assisted interpretation.
-- Separation of duties entre reasoning y execution.
+- Separación entre razonamiento y ejecución.
 
 ## Protección de información
 

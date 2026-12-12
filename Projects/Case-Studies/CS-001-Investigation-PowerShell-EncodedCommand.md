@@ -1,5 +1,7 @@
 # CS-001 — Investigación de PowerShell EncodedCommand
 
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
+
 ## Resumen ejecutivo
 
 Este caso documenta un escenario de **PowerShell `-EncodedCommand`** compuesto por **tres pruebas controladas** realizadas dentro del laboratorio.
@@ -153,7 +155,7 @@ Por ello, una detección correcta requiere contexto adicional, como:
 
 ---
 
-## Threat Hunting Assessment
+## Análisis de Threat Hunting
 
 La revisión ampliada confirmó que:
 
@@ -204,7 +206,7 @@ En un entorno empresarial real, una alerta de este tipo debe evaluarse según co
 
 - Una misma técnica puede generar eventos diferentes según la cadena de procesos.
 - No todos los eventos que contienen `-EncodedCommand` cumplen la lógica de una regla específica.
-- La evidencia debe correlacionarse por timestamp, proceso padre, Process ID y demás campos relevantes antes de atribuir una alerta.
+- La evidencia debe correlacionarse por marca de tiempo, proceso padre, identificador de proceso (Process ID) y demás campos relevantes antes de atribuir una alerta.
 - Base64 es codificación, no cifrado.
 - Detection Validation y Threat Hunting se complementan: la primera comprueba la regla y el segundo amplía el contexto.
 
@@ -222,6 +224,6 @@ La documentación queda así alineada con la evidencia disponible y con la lógi
 
 ## Proyectos relacionados
 
-- **WI-001** — PowerShell EncodedCommand.
-- **DR-001** — Validate Wazuh Rule 92057.
-- **TH-001** — Threat Hunting: PowerShell EncodedCommand.
+- [WI-001 — PowerShell EncodedCommand](../Windows-Investigations/WI-001-PowerShell-EncodedCommand.md).
+- [DR-001 — Validate Wazuh Rule 92057](../Detection-Rules/DR-001-Validate-Wazuh-Rule-92057-PowerShell-EncodedCommand.md).
+- [TH-001 — Threat Hunting: PowerShell EncodedCommand](../Threat-Hunting-Reports/TH-001-PowerShell-EncodedCommand.md).

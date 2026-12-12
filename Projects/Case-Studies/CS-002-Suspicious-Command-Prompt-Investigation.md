@@ -1,4 +1,6 @@
-# CS-002 - Suspicious Command Prompt Investigation
+# CS-002 — Suspicious Command Prompt Investigation
+
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
 
 ## Executive Summary
 
@@ -10,13 +12,13 @@ This case study documents the complete investigation, from telemetry generation 
 
 ---
 
-# Objective
+## Objective
 
 Investigate the execution of **cmd.exe** initiated from **PowerShell**, validate the telemetry collected by Sysmon and analyze the event from the perspective of a SOC analyst.
 
 ---
 
-# Scenario
+## Scenario
 
 As part of a controlled laboratory exercise, PowerShell was used to launch a Windows Command Prompt session.
 
@@ -30,7 +32,7 @@ The objective was to generate controlled telemetry to validate native Wazuh dete
 
 ---
 
-# Scope
+## Scope
 
 The investigation included:
 
@@ -44,7 +46,7 @@ The investigation included:
 
 ---
 
-# Investigation
+## Investigation
 
 The investigation started after Wazuh generated Rule **92004**, identifying that **PowerShell** launched **cmd.exe**.
 
@@ -61,7 +63,7 @@ The event was successfully processed by Wazuh and correlated with the native det
 
 ---
 
-# Timeline
+## Timeline
 
 | Time | Event |
 |------|-------|
@@ -74,9 +76,9 @@ The event was successfully processed by Wazuh and correlated with the native det
 
 ---
 
-# Evidence
+## Evidence
 
-## Observed Event
+### Observed Event
 
 | Field | Value |
 |--------|-------|
@@ -90,7 +92,7 @@ The event was successfully processed by Wazuh and correlated with the native det
 
 ---
 
-## Detection
+### Detection
 
 | Field | Value |
 |--------|-------|
@@ -100,7 +102,7 @@ The event was successfully processed by Wazuh and correlated with the native det
 
 ---
 
-# Technical Analysis
+## Technical Analysis
 
 PowerShell spawning **cmd.exe** is a common administrative behavior.
 
@@ -119,7 +121,7 @@ The available evidence supports classifying the activity as an expected laborato
 
 ---
 
-# Detection Validation
+## Detection Validation
 
 The investigation also confirmed the internal processing path followed by Wazuh.
 
@@ -165,7 +167,7 @@ The native rule successfully identified the parent-child relationship without re
 
 ---
 
-# MITRE ATT&CK
+## MITRE ATT&CK
 
 | Tactic | Technique |
 |----------|-----------|
@@ -173,7 +175,7 @@ The native rule successfully identified the parent-child relationship without re
 
 ---
 
-# Risk Assessment
+## Risk Assessment
 
 | Factor | Assessment |
 |---------|------------|
@@ -185,7 +187,7 @@ PowerShell launching cmd.exe should always be reviewed because the same behavior
 
 ---
 
-# Recommendations
+## Recommendations
 
 - Validate the execution context.
 - Review parent-child process relationships.
@@ -196,7 +198,7 @@ PowerShell launching cmd.exe should always be reviewed because the same behavior
 
 ---
 
-# Lessons Learned
+## Lessons Learned
 
 - Parent-child process analysis provides valuable context during investigations.
 - Native Wazuh rules cover many common execution techniques.
@@ -206,17 +208,17 @@ PowerShell launching cmd.exe should always be reviewed because the same behavior
 
 ---
 
-# References
+## References
 
-- WI-002 – cmd Execution
-- TH-002 – LOLBins Activity
-- DR-002 – Validate Wazuh Rule 92004
+- [WI-002 — cmd Execution](../Windows-Investigations/WI-002-cmd-Execution.md)
+- [TH-002 — LOLBins Activity](../Threat-Hunting-Reports/TH-002-LOLBins-Activity.md)
+- [DR-002 — Validate Wazuh Rule 92004](../Detection-Rules/DR-002-Validate-Wazuh-Rule-92004-PowerShell-Spawning-Command-Prompt.md)
 - Microsoft Sysmon
 - MITRE ATT&CK – T1059.003
 
 ---
 
-# Conclusion
+## Conclusion
 
 This investigation validated the complete detection workflow for **PowerShell spawning Windows Command Prompt**, from telemetry generation through Sysmon to native alert generation within Wazuh.
 

@@ -1,14 +1,18 @@
 # Linux Investigations
 
+[← Proyectos](../README.md)
+
+**Estado:** índice metodológico; aún no se han publicado investigaciones individuales de Linux.
+
 ## Descripción
 
-La carpeta **Linux Investigations** reúne las investigaciones técnicas realizadas sobre eventos de seguridad generados en sistemas **Linux**, utilizando la telemetría recopilada por **Wazuh SIEM**, **auditd**, **Syslog** y **Journalctl**.
+La carpeta **Linux Investigations** está destinada a reunir investigaciones técnicas sobre eventos de seguridad generados en sistemas **Linux**, utilizando la telemetría recopilada por **Wazuh SIEM**, **auditd**, **Syslog** y **`journalctl`**.
 
 Cada investigación documenta el proceso de análisis aplicado para comprender el comportamiento observado, validar alertas y determinar si una actividad corresponde a una operación legítima o potencialmente maliciosa.
 
 ---
 
-# Objetivos
+## Objetivos
 
 Esta sección tiene como finalidad:
 
@@ -21,7 +25,7 @@ Esta sección tiene como finalidad:
 
 ---
 
-# Alcance
+## Alcance
 
 Las investigaciones podrán incluir escenarios relacionados con:
 
@@ -29,7 +33,7 @@ Las investigaciones podrán incluir escenarios relacionados con:
 - sudo.
 - auditd.
 - Syslog.
-- Journalctl.
+- `journalctl`.
 - Bash.
 - Cron.
 - systemd.
@@ -44,27 +48,27 @@ Cada caso será documentado de forma independiente.
 
 ---
 
-# Metodología
+## Metodología
 
 Todas las investigaciones seguirán una metodología uniforme para garantizar consistencia y facilitar su comprensión.
 
-## Estructura
+### Estructura
 
-- Resumen Ejecutivo.
+- Resumen ejecutivo.
 - Objetivo.
 - Escenario.
-- Fuente de Información.
+- Fuente de información.
 - Análisis.
 - Hallazgos.
 - Evaluación.
 - Conclusión.
 - Mapeo MITRE ATT&CK.
-- Competencias Desarrolladas.
-- Lecciones Aprendidas.
+- Competencias desarrolladas.
+- Lecciones aprendidas.
 
 ---
 
-# Fuentes de Información
+## Fuentes de información
 
 Las investigaciones podrán utilizar información proveniente de:
 
@@ -72,14 +76,14 @@ Las investigaciones podrán utilizar información proveniente de:
 - Wazuh Manager.
 - auditd.
 - Syslog.
-- Journalctl.
+- `journalctl`.
 - Bash History.
 - Registros del sistema.
 - Alertas del SIEM.
 
 ---
 
-# Tipos de Investigaciones
+## Tipos de investigaciones
 
 Algunos ejemplos de investigaciones que formarán parte de esta sección son:
 
@@ -98,6 +102,6 @@ Cada investigación será documentada de forma independiente y basada en eventos
 
 ---
 
-# Objetivo del Portafolio
+## Objetivo del portafolio
 
-Las investigaciones documentadas en esta sección representan la aplicación práctica de los conocimientos adquiridos durante el desarrollo del laboratorio, permitiendo demostrar experiencia en el análisis de eventos, validación de alertas e investigación de incidentes en sistemas Linux.
+Los futuros casos permitirán documentar el análisis de eventos, la validación de alertas y la investigación de actividades en Linux, con evidencia de laboratorio.

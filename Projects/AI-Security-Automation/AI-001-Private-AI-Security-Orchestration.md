@@ -1,8 +1,10 @@
 # AI-001 — Private AI Security Orchestration Lab
 
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
+
 ## Resumen ejecutivo
 
-Este proyecto documenta el diseño e implementación inicial de una arquitectura privada de IA orientada a **automatización técnica y operaciones de seguridad** dentro de un laboratorio controlado.
+Este proyecto documenta el diseño y la implementación inicial de una arquitectura privada de IA orientada a **automatización técnica y operaciones de seguridad** dentro de un laboratorio controlado.
 
 El objetivo fue integrar un **LLM local** con una capa de **Agent/API** capaz de interpretar solicitudes en lenguaje natural y transformarlas en acciones técnicas autorizadas, manteniendo una separación estricta entre **razonamiento** y **ejecución**.
 
@@ -10,7 +12,7 @@ La implementación sigue un principio central:
 
 > El modelo puede interpretar y solicitar acciones, pero no dispone de acceso irrestricto al sistema operativo ni ejecuta comandos arbitrarios directamente.
 
-La documentación pública está sanitizada para demostrar las capacidades técnicas sin revelar información operativa sensible del entorno.
+La documentación pública excluye información sensible para demostrar las capacidades técnicas sin revelar información operativa sensible del entorno.
 
 ---
 
@@ -133,7 +135,7 @@ La interfaz se mantiene separada del motor de inferencia y de la capa de ejecuci
 Se implementó una capa intermedia responsable de:
 
 - interpretar solicitudes;
-- identificar la tool solicitada;
+- identificar la herramienta solicitada;
 - validar argumentos;
 - comprobar que la operación esté autorizada;
 - controlar el flujo de ejecución;
@@ -164,7 +166,7 @@ Execution Plane
 
 La salida de las herramientas no se utiliza directamente como única fuente de verdad para el LLM.
 
-Primero se procesa mediante parsers determinísticos para obtener campos estructurados como:
+Primero se procesa mediante analizadores deterministas (parsers) para obtener campos estructurados como:
 
 - estado de ejecución;
 - resultado principal;
@@ -204,7 +206,7 @@ Las ejecuciones técnicas utilizan límites temporales para evitar procesos bloq
 El flujo registra, como mínimo:
 
 - acción solicitada;
-- tool utilizada;
+- herramienta utilizada;
 - resultado;
 - estado de ejecución;
 - momento de la operación.
@@ -249,9 +251,9 @@ Resultado estructurado
 Interpretación asistida por IA
 ```
 
-La prueba confirmó que la arquitectura podía completar el ciclo desde la solicitud hasta la ejecución real sin otorgar al modelo un shell arbitrario.
+La prueba confirmó que la arquitectura podía completar el ciclo desde la solicitud hasta la ejecución real sin otorgar al modelo acceso arbitrario a una shell.
 
-No se publican el activo utilizado, direccionamiento, hostname ni otros identificadores internos.
+No se publican el activo utilizado, su direccionamiento, el nombre de host ni otros identificadores internos.
 
 ---
 
@@ -293,7 +295,7 @@ La misma arquitectura puede evolucionar para soportar, bajo autorización y dent
 - control validation;
 - security knowledge retrieval.
 
-Cada nueva capacidad debe implementarse como una **tool explícita**, con su propia validación, timeout, auditoría y parser.
+Cada nueva capacidad debe implementarse como una **herramienta explícitamente autorizada**, con su propia validación, límite de tiempo, auditoría y analizador.
 
 ---
 
@@ -304,7 +306,7 @@ La documentación pública no expone:
 - organizaciones involucradas;
 - datos de clientes;
 - nombres internos de activos;
-- IPs privadas;
+- direcciones IP privadas;
 - segmentos de red;
 - credenciales;
 - claves API;
@@ -315,7 +317,7 @@ La documentación pública no expone:
 - reglas propietarias;
 - documentación empresarial privada.
 
-La información publicada es suficiente para demostrar el conocimiento técnico sin comprometer la seguridad del entorno real.
+La información publicada es suficiente para demostrar el conocimiento técnico sin comprometer la seguridad del entorno.
 
 ---
 
@@ -325,7 +327,7 @@ La implementación corresponde a una etapa inicial y controlada del laboratorio.
 
 El modelo local utilizado es adecuado para validar integración y tool orchestration, pero no se asume que pueda reemplazar modelos de mayor capacidad para razonamiento complejo.
 
-La cantidad de tools autorizadas se mantiene deliberadamente reducida mientras se valida la arquitectura de seguridad.
+La cantidad de herramientas autorizadas se mantiene deliberadamente reducida mientras se valida la arquitectura de seguridad.
 
 ---
 
@@ -333,7 +335,7 @@ La cantidad de tools autorizadas se mantiene deliberadamente reducida mientras s
 
 La evolución prevista del laboratorio incluye, cuando exista evidencia real para documentarlo:
 
-- incorporación gradual de nuevas tools autorizadas;
+- incorporación gradual de nuevas herramientas autorizadas;
 - RAG sobre documentación técnica sanitizada;
 - análisis asistido de logs;
 - integración con workflows de Vulnerability Management;
