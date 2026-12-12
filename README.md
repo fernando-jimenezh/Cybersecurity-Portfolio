@@ -1,11 +1,11 @@
 # Cybersecurity Portfolio
 
 <p align="center">
-  <strong>SOC Operations · SIEM · Security Monitoring · Threat Hunting · Detection Engineering · Vulnerability Assessment · Network Security · Security Automation · AI-assisted Security Operations</strong>
+  <strong>Cybersecurity Engineering · IT Infrastructure · Defensive Security</strong>
 </p>
 
 <p align="center">
-  Portafolio técnico basado en <strong>experiencia práctica de laboratorio</strong>, telemetría real generada en entornos controlados, evaluaciones autorizadas, automatización y documentación basada en evidencia.
+  Portafolio personal de ingeniería de ciberseguridad, con enfoque técnico en infraestructura, redes, controles de seguridad y operaciones defensivas. Los proyectos publicados se sustentan en pruebas de laboratorio, evaluaciones autorizadas y evidencia técnica.
 </p>
 
 <p align="center">
@@ -15,6 +15,23 @@
   <a href="Projects/AI-Security-Automation/README.md"><strong>AI Security Automation</strong></a> ·
   <a href="Knowledge-Base/README.md"><strong>Knowledge Base</strong></a>
 </p>
+
+---
+
+## Enfoque profesional
+
+Mi línea de trabajo actual es la **ingeniería de ciberseguridad (Cybersecurity Engineering)**, apoyada en mi experiencia en infraestructura TI, sistemas y redes. El portafolio documenta actividades técnicas de implementación, integración, monitoreo y validación de controles.
+
+Mi objetivo de desarrollo profesional es profundizar en **arquitectura de ciberseguridad (Cybersecurity Architecture)**, especialmente en el diseño de soluciones, análisis de requisitos, evaluación de alternativas y justificación de decisiones técnicas. El estudio de gobierno, riesgo y cumplimiento (GRC) complementa esta orientación, sin constituir una especialidad independiente ni una acreditación.
+
+| Área | Enfoque |
+|---|---|
+| Ingeniería de ciberseguridad | Base profesional y técnica actual |
+| Seguridad defensiva y automatización | Capacidades prácticas documentadas en el portafolio |
+| Arquitectura de ciberseguridad | Objetivo de desarrollo profesional |
+| GRC | Conocimientos complementarios en desarrollo |
+
+El portafolio distingue la experiencia profesional de las pruebas de laboratorio y los diseños conceptuales. No constituye una oferta de servicios ni una declaración de certificaciones o experiencia no acreditadas.
 
 ---
 
@@ -258,9 +275,11 @@ Para automatización e IA se añaden:
 
 ---
 
-## Estructura escalable
+## Evolución del portafolio
 
-Los nuevos escenarios se incorporan únicamente cuando existe trabajo práctico y evidencia que los respalde. El portafolio prioriza calidad, trazabilidad y consistencia técnica sobre cantidad de documentos.
+Los nuevos trabajos se incorporarán cuando exista contenido técnico suficiente. Los estudios de arquitectura deberán distinguir requisitos, alcance, alternativas, decisiones, riesgos, controles y criterios de validación. Cuando un trabajo sea conceptual se identificará expresamente como tal, sin presentarlo como una implementación validada.
+
+Se prioriza calidad, trazabilidad y consistencia técnica sobre cantidad de documentos. No se publican datos de empleadores, clientes o terceros sin autorización.
 
 ---
 
@@ -274,7 +293,7 @@ La Knowledge Base conserva notas y fundamentos técnicos relacionados directamen
 
 ## Perfil profesional
 
-Este repositorio contiene evidencia técnica y experiencia práctica de laboratorio orientada a ciberseguridad.
+Este repositorio contiene evidencia de actividades técnicas de laboratorio relacionadas con ingeniería de ciberseguridad y operaciones defensivas. La arquitectura de ciberseguridad es una línea de desarrollo profesional, no un cargo que se atribuya a partir de estos ejercicios.
 
 Para experiencia profesional, formación, competencias, CV y credenciales:
 
