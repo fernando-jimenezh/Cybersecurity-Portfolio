@@ -1,5 +1,7 @@
 # Foundation — Telemetry Collection
 
+[← Laboratorios](../../README.md)
+
 ## Objetivo
 
 Implementar la recolección de telemetría desde los diferentes sistemas del laboratorio hacia **Wazuh SIEM**, garantizando la disponibilidad de eventos necesarios para actividades de **Security Monitoring**, **Threat Hunting**, **Detection Engineering** e **Incident Response**.
@@ -99,8 +101,8 @@ Antes de iniciar este laboratorio se verificó:
 
 Las principales actividades realizadas fueron:
 
-1. Instalación del Wazuh Agent en Windows.
-2. Instalación del Wazuh Agent en Ubuntu.
+1. Instalación de Wazuh Agent en Windows.
+2. Instalación de Wazuh Agent en Ubuntu.
 3. Registro de los agentes.
 4. Configuración del archivo `ossec.conf` cuando correspondía.
 5. Configuración de fuentes de eventos.
@@ -167,18 +169,18 @@ Se verificó:
 - procesamiento por el Manager;
 - indexación de información;
 - visualización desde Wazuh Dashboard;
-- consistencia de timestamps y contexto del evento.
+- coherencia de las marcas de tiempo y contexto del evento.
 
 ---
 
-## Problemas encontrados y troubleshooting
+## Incidencias y diagnóstico técnico
 
 Durante la implementación pueden presentarse situaciones como:
 
 - agentes desconectados;
 - configuración incorrecta del Manager;
 - errores de certificados;
-- bloqueo de puertos o Firewall;
+- bloqueo de puertos o filtrado por firewall;
 - desincronización horaria;
 - errores de configuración del agente;
 - problemas de permisos o lectura de fuentes de logs.
@@ -216,7 +218,7 @@ En esta etapa se valida la correcta generación y recepción de telemetría. Las
 
 ---
 
-## Mapeo MITRE ATT&CK
+## Mapeo de MITRE ATT&CK
 
 No aplica de forma directa a la infraestructura de recolección. El mapeo se realiza sobre comportamientos, detecciones e investigaciones concretas.
 

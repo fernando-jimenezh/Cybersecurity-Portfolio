@@ -1,12 +1,16 @@
 # Purple Team
 
+[← Laboratorios](../README.md)
+
+**Estado:** metodología de validación defensiva; los resultados concretos se documentan en los casos individuales.
+
 ## Objetivo
 
 Validar la capacidad de detección del laboratorio mediante la simulación controlada de técnicas utilizadas por actores maliciosos, verificando la efectividad de las reglas implementadas, la calidad de la telemetría y la visibilidad proporcionada por **Wazuh SIEM**.
 
 ---
 
-# Alcance
+## Alcance
 
 Este laboratorio documenta las actividades realizadas para evaluar los controles de seguridad implementados dentro del laboratorio.
 
@@ -23,7 +27,7 @@ No contempla pruebas de intrusión sobre entornos de producción.
 
 ---
 
-# Arquitectura
+## Arquitectura
 
 ```
 Kali Linux
@@ -52,32 +56,32 @@ Análisis y Validación
 
 ---
 
-# Tecnologías Utilizadas
+## Tecnologías utilizadas
 
-## SIEM
+### SIEM
 
 - Wazuh
 
-## Sistemas Operativos
+### Sistemas operativos
 
 - Windows 11
 - Ubuntu
 - Kali Linux
 
-## Herramientas
+### Herramientas
 
 - Sysmon
 - PowerShell
 - Bash
 - Wazuh Agent
 
-## Framework
+### Marco de referencia
 
 - MITRE ATT&CK
 
 ---
 
-# Requisitos
+## Requisitos
 
 Antes de iniciar las simulaciones se verificó:
 
@@ -89,7 +93,7 @@ Antes de iniciar las simulaciones se verificó:
 
 ---
 
-# Implementación
+## Implementación
 
 Las actividades desarrolladas incluyen:
 
@@ -103,7 +107,7 @@ Las actividades desarrolladas incluyen:
 
 ---
 
-# Configuración
+## Configuración
 
 Las validaciones utilizan la información obtenida desde:
 
@@ -117,7 +121,7 @@ Las configuraciones específicas de cada simulación serán documentadas en los 
 
 ---
 
-# Validación
+## Validación
 
 Cada ejercicio contempla:
 
@@ -130,7 +134,7 @@ Cada ejercicio contempla:
 
 ---
 
-# Evidencias
+## Evidencias
 
 Las actividades podrán documentar:
 
@@ -143,7 +147,7 @@ Las actividades podrán documentar:
 
 ---
 
-# Detecciones Implementadas
+## Detecciones implementadas
 
 Las simulaciones permiten validar:
 
@@ -154,13 +158,13 @@ Las simulaciones permiten validar:
 
 ---
 
-# Mapeo MITRE ATT&CK
+## Mapeo de MITRE ATT&CK
 
-Cada escenario será relacionado con las tácticas y técnicas correspondientes del framework **MITRE ATT&CK**, permitiendo evaluar la cobertura del laboratorio y detectar oportunidades de mejora.
+Cada escenario será relacionado con las tácticas y técnicas correspondientes del marco **MITRE ATT&CK**, permitiendo evaluar la cobertura del laboratorio y detectar oportunidades de mejora.
 
 ---
 
-# Aplicación en un Entorno Empresarial
+## Aplicación en un entorno empresarial
 
 Las actividades desarrolladas representan tareas habituales realizadas por equipos **Purple Team**, permitiendo:
 
@@ -172,9 +176,9 @@ Las actividades desarrolladas representan tareas habituales realizadas por equip
 
 ---
 
-# Competencias Desarrolladas
+## Competencias desarrolladas
 
-Al finalizar este laboratorio se fortalecieron las siguientes competencias:
+Competencias que aborda esta metodología:
 
 - Purple Team.
 - Validación de controles de seguridad.
@@ -186,7 +190,7 @@ Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
 ---
 
-# Lecciones Aprendidas
+## Lecciones aprendidas
 
 - La simulación controlada permite evaluar objetivamente la capacidad de detección del laboratorio.
 - La calidad de la telemetría influye directamente en la efectividad del monitoreo.
@@ -195,7 +199,7 @@ Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
 ---
 
-# Referencias
+## Referencias
 
 - MITRE ATT&CK
 - Wazuh Documentation

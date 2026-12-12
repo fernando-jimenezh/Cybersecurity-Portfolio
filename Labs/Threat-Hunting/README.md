@@ -1,12 +1,14 @@
 # Threat Hunting
 
+[← Laboratorios](../README.md)
+
 ## Objetivo
 
-Desarrollar una metodología estructurada para identificar comportamientos anómalos y actividades potencialmente maliciosas mediante el análisis de la telemetría generada por los sistemas del laboratorio, utilizando **Wazuh SIEM** y el framework **MITRE ATT&CK** como base para las investigaciones.
+Desarrollar una metodología estructurada para identificar comportamientos anómalos y actividades potencialmente maliciosas mediante el análisis de la telemetría generada por los sistemas del laboratorio, utilizando **Wazuh SIEM** y el marco **MITRE ATT&CK** como base para las investigaciones.
 
 ---
 
-# Alcance
+## Alcance
 
 Este laboratorio documenta el proceso de **Threat Hunting** realizado sobre los eventos recopilados por el laboratorio.
 
@@ -23,7 +25,7 @@ Las investigaciones específicas serán desarrolladas en los proyectos contenido
 
 ---
 
-# Arquitectura
+## Arquitectura
 
 ```
 Windows 11          Ubuntu
@@ -47,22 +49,22 @@ Windows 11          Ubuntu
 
 ---
 
-# Tecnologías Utilizadas
+## Tecnologías utilizadas
 
-## SIEM
+### SIEM
 
 - Wazuh
 
-## Sistemas Operativos
+### Sistemas operativos
 
 - Windows 11
 - Ubuntu
 
-## Frameworks
+### Marco de referencias
 
 - MITRE ATT&CK
 
-## Herramientas
+### Herramientas
 
 - Sysmon
 - PowerShell
@@ -72,7 +74,7 @@ Windows 11          Ubuntu
 
 ---
 
-# Requisitos
+## Requisitos
 
 Antes de realizar actividades de **Threat Hunting** se verificó:
 
@@ -84,7 +86,7 @@ Antes de realizar actividades de **Threat Hunting** se verificó:
 
 ---
 
-# Metodología
+## Metodología
 
 Las investigaciones siguen una metodología basada en hipótesis.
 
@@ -99,7 +101,7 @@ Proceso utilizado:
 
 ---
 
-# Hipótesis de Investigación
+## Hipótesis de Investigación
 
 Algunos ejemplos de hipótesis que serán desarrolladas durante este laboratorio son:
 
@@ -116,7 +118,7 @@ Cada hipótesis será desarrollada posteriormente mediante casos prácticos.
 
 ---
 
-# Fuentes de Información
+## Fuentes de Información
 
 Las investigaciones utilizan información proveniente de:
 
@@ -140,7 +142,7 @@ Las investigaciones utilizan información proveniente de:
 
 ---
 
-# Validación
+## Validación
 
 Cada investigación contempla:
 
@@ -152,7 +154,7 @@ Cada investigación contempla:
 
 ---
 
-# Evidencias
+## Evidencias
 
 Las evidencias podrán incluir:
 
@@ -166,7 +168,7 @@ Las evidencias podrán incluir:
 
 ---
 
-# Detecciones Implementadas
+## Detecciones implementadas
 
 Durante este laboratorio se utilizan las reglas predeterminadas de **Wazuh** para apoyar las investigaciones.
 
@@ -174,15 +176,15 @@ Las reglas personalizadas serán desarrolladas en el laboratorio **Detection Eng
 
 ---
 
-# Mapeo MITRE ATT&CK
+## Mapeo de MITRE ATT&CK
 
-Las investigaciones serán relacionadas con las tácticas y técnicas correspondientes del framework **MITRE ATT&CK**.
+Las investigaciones serán relacionadas con las tácticas y técnicas correspondientes del marco **MITRE ATT&CK**.
 
 El objetivo es comprender el comportamiento observado y mejorar las capacidades de detección del laboratorio.
 
 ---
 
-# Aplicación en un Entorno Empresarial
+## Aplicación en un entorno empresarial
 
 Las actividades desarrolladas representan tareas habituales de un **Threat Hunter**, entre ellas:
 
@@ -195,7 +197,7 @@ Las actividades desarrolladas representan tareas habituales de un **Threat Hunte
 
 ---
 
-# Competencias Desarrolladas
+## Competencias desarrolladas
 
 Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
@@ -209,7 +211,7 @@ Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
 ---
 
-# Lecciones Aprendidas
+## Lecciones aprendidas
 
 - La calidad de una investigación depende de la calidad de la telemetría disponible.
 - Formular una hipótesis permite orientar el análisis y reducir el tiempo de investigación.
@@ -218,7 +220,7 @@ Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
 ---
 
-# Referencias
+## Referencias
 
 - MITRE ATT&CK
 - Wazuh Documentation

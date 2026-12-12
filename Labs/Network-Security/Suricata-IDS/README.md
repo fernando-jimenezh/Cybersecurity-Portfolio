@@ -1,5 +1,7 @@
 # Suricata IDS — Network Security Monitoring
 
+[← Laboratorios](../../README.md)
+
 ## Objetivo
 
 Documentar la implementación práctica de **Suricata** como sensor IDS dentro de un laboratorio controlado de ciberseguridad, orientado a **Network Security Monitoring**, generación de alertas y futura correlación con el SIEM.
@@ -43,11 +45,11 @@ SIEM / análisis defensivo
 
 - Network IDS.
 - Network Security Monitoring.
-- Linux administration aplicada a seguridad.
+- Administración de Linux aplicada a la seguridad.
 - Configuración de reglas IDS.
 - Análisis de logs de red.
 - Generación de telemetría de seguridad.
-- Troubleshooting basado en logs.
+- Diagnóstico de problemas (troubleshooting) basado en registros.
 - Integración conceptual IDS → SIEM.
 
 ## Evidencia

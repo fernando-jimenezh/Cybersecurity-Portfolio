@@ -1,12 +1,14 @@
 # Detection Engineering
 
+[← Laboratorios](../README.md)
+
 ## Objetivo
 
-Diseñar, implementar y validar reglas de detección orientadas a identificar actividades potencialmente maliciosas utilizando **Wazuh SIEM**, reglas personalizadas y el framework **MITRE ATT&CK**, con el propósito de mejorar la capacidad de detección del laboratorio.
+Diseñar, implementar y validar reglas de detección orientadas a identificar actividades potencialmente maliciosas utilizando **Wazuh SIEM**, reglas personalizadas y el marco **MITRE ATT&CK**, con el propósito de mejorar la capacidad de detección del laboratorio.
 
 ---
 
-# Alcance
+## Alcance
 
 Este laboratorio contempla el desarrollo y validación de mecanismos de detección basados en la telemetría recopilada por el laboratorio.
 
@@ -23,7 +25,7 @@ No contempla actividades de respuesta a incidentes, las cuales serán desarrolla
 
 ---
 
-# Arquitectura
+## Arquitectura
 
 ```
 Endpoints
@@ -52,18 +54,18 @@ Wazuh Dashboard
 
 ---
 
-# Tecnologías Utilizadas
+## Tecnologías utilizadas
 
-## SIEM
+### SIEM
 
 - Wazuh
 
-## Sistemas Operativos
+### Sistemas operativos
 
 - Windows 11
 - Ubuntu
 
-## Herramientas
+### Herramientas
 
 - Sysmon
 - Sigma
@@ -71,13 +73,13 @@ Wazuh Dashboard
 - XML
 - JSON
 
-## Framework
+### Marco de referencia
 
 - MITRE ATT&CK
 
 ---
 
-# Requisitos
+## Requisitos
 
 Antes de iniciar este laboratorio se verificó:
 
@@ -89,7 +91,7 @@ Antes de iniciar este laboratorio se verificó:
 
 ---
 
-# Implementación
+## Implementación
 
 Las principales actividades realizadas fueron:
 
@@ -103,7 +105,7 @@ Las principales actividades realizadas fueron:
 
 ---
 
-# Configuración
+## Configuración
 
 Las reglas desarrolladas consideran:
 
@@ -118,7 +120,7 @@ Las configuraciones específicas serán documentadas dentro de los proyectos cor
 
 ---
 
-# Validación
+## Validación
 
 Cada regla es validada verificando:
 
@@ -131,7 +133,7 @@ Cada regla es validada verificando:
 
 ---
 
-# Evidencias
+## Evidencias
 
 Las evidencias podrán incluir:
 
@@ -143,9 +145,9 @@ Las evidencias podrán incluir:
 
 ---
 
-# Detecciones Implementadas
+## Detecciones implementadas
 
-Durante este laboratorio se desarrollarán detecciones para escenarios como:
+Los escenarios previstos para ampliar la cobertura incluyen:
 
 - Ejecución de PowerShell.
 - Uso de LOLBins.
@@ -156,17 +158,17 @@ Durante este laboratorio se desarrollarán detecciones para escenarios como:
 - Tareas programadas.
 - Actividad administrativa inusual.
 
-Cada caso será documentado de forma independiente.
+Los casos publicados se encuentran en [Detection Rules](../../Projects/Detection-Rules/README.md).
 
 ---
 
-# Mapeo MITRE ATT&CK
+## Mapeo de MITRE ATT&CK
 
-Cada regla será relacionada con la técnica correspondiente del framework **MITRE ATT&CK**, facilitando la comprensión del comportamiento detectado y la cobertura del laboratorio.
+Cada regla será relacionada con la técnica correspondiente del marco **MITRE ATT&CK**, facilitando la comprensión del comportamiento detectado y la cobertura del laboratorio.
 
 ---
 
-# Aplicación en un Entorno Empresarial
+## Aplicación en un entorno empresarial
 
 Las actividades realizadas representan funciones habituales de un **Detection Engineer** y de un **SOC Analyst**, entre ellas:
 
@@ -178,7 +180,7 @@ Las actividades realizadas representan funciones habituales de un **Detection En
 
 ---
 
-# Competencias Desarrolladas
+## Competencias desarrolladas
 
 Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
@@ -192,7 +194,7 @@ Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
 ---
 
-# Lecciones Aprendidas
+## Lecciones aprendidas
 
 - Una buena detección comienza con una adecuada comprensión de la telemetría.
 - La validación continua mejora la calidad de las alertas.
@@ -201,7 +203,7 @@ Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
 ---
 
-# Referencias
+## Referencias
 
 - Wazuh Documentation
 - Sigma Documentation

@@ -1,5 +1,7 @@
 # Foundation — Wazuh Deployment
 
+[← Laboratorios](../../README.md)
+
 ## Objetivo
 
 Implementar una plataforma **SIEM** basada en **Wazuh** que permita centralizar eventos de seguridad, administrar agentes, generar alertas y servir como plataforma principal para actividades de **Security Monitoring**, **Threat Hunting**, **Detection Engineering** e **Incident Response**.
@@ -73,7 +75,7 @@ Wazuh Dashboard
 
 ## Requisitos
 
-Para la implementación se consideró:
+Para la implementación se consideraron los siguientes requisitos:
 
 - Ubuntu Server actualizado;
 - acceso a Internet para instalación y actualización;
@@ -140,7 +142,7 @@ Se verificó el correcto funcionamiento de:
 - Filebeat;
 - Wazuh API.
 
-Además se comprobó:
+Además, se comprobó:
 
 - acceso a la interfaz web;
 - estado de servicios;
@@ -150,7 +152,7 @@ Además se comprobó:
 
 ---
 
-## Problemas encontrados y troubleshooting
+## Incidencias y diagnóstico técnico
 
 Durante el despliegue se presentaron incidencias propias de la configuración de una plataforma SIEM, entre ellas:
 
@@ -191,7 +193,7 @@ En esta etapa el objetivo principal fue validar la infraestructura del SIEM. Las
 
 ---
 
-## Mapeo MITRE ATT&CK
+## Mapeo de MITRE ATT&CK
 
 No aplica de forma directa al despliegue de infraestructura. MITRE ATT&CK se utiliza posteriormente para mapear comportamientos, detecciones e investigaciones.
 

@@ -1,12 +1,16 @@
 # Incident Response
 
+[← Laboratorios](../README.md)
+
+**Estado:** metodología de referencia. No acredita la ejecución de un ciclo completo de contención, erradicación y recuperación.
+
 ## Objetivo
 
 Aplicar un proceso estructurado de **Incident Response** para analizar, contener, documentar y comprender incidentes de seguridad detectados durante las actividades de monitoreo del laboratorio, utilizando la información recopilada por **Wazuh SIEM** y otras fuentes de telemetría.
 
 ---
 
-# Alcance
+## Alcance
 
 Este laboratorio documenta el proceso de respuesta ante incidentes dentro del entorno de laboratorio.
 
@@ -23,7 +27,7 @@ Incluye:
 
 ---
 
-# Arquitectura
+## Arquitectura
 
 ```
 Endpoint
@@ -55,31 +59,31 @@ Incident Response
 
 ---
 
-# Tecnologías Utilizadas
+## Tecnologías utilizadas
 
-## SIEM
+### SIEM
 
 - Wazuh
 
-## Sistemas Operativos
+### Sistemas operativos
 
 - Windows 11
 - Ubuntu
 
-## Herramientas
+### Herramientas
 
 - Sysmon
 - PowerShell
 - Windows Event Logs
 - auditd
 
-## Framework
+### Marco de referencia
 
 - MITRE ATT&CK
 
 ---
 
-# Requisitos
+## Requisitos
 
 Antes de iniciar una investigación se verificó:
 
@@ -91,7 +95,7 @@ Antes de iniciar una investigación se verificó:
 
 ---
 
-# Implementación
+## Implementación
 
 El proceso de respuesta contempla las siguientes etapas:
 
@@ -106,7 +110,7 @@ El proceso de respuesta contempla las siguientes etapas:
 
 ---
 
-# Configuración
+## Configuración
 
 Las investigaciones utilizan la información recopilada por:
 
@@ -114,13 +118,13 @@ Las investigaciones utilizan la información recopilada por:
 - Windows Event Logs.
 - Sysmon.
 - auditd.
-- Journalctl.
+- `journalctl`.
 
 ---
 
-# Validación
+## Validación
 
-Cada incidente es validado mediante:
+La validación de un incidente requiere:
 
 - Correlación de eventos.
 - Revisión cronológica.
@@ -130,7 +134,7 @@ Cada incidente es validado mediante:
 
 ---
 
-# Evidencias
+## Evidencias
 
 Las investigaciones podrán documentar:
 
@@ -144,7 +148,7 @@ Las investigaciones podrán documentar:
 
 ---
 
-# Detecciones Implementadas
+## Detecciones implementadas
 
 Las investigaciones utilizan las reglas disponibles en **Wazuh** para apoyar el proceso de análisis.
 
@@ -152,13 +156,13 @@ Las reglas desarrolladas específicamente para cada escenario serán documentada
 
 ---
 
-# Mapeo MITRE ATT&CK
+## Mapeo de MITRE ATT&CK
 
-Cada incidente será relacionado con las tácticas y técnicas correspondientes del framework **MITRE ATT&CK**, facilitando la comprensión del comportamiento observado y la cobertura de las capacidades de detección.
+Cada incidente será relacionado con las tácticas y técnicas correspondientes del marco **MITRE ATT&CK**, facilitando la comprensión del comportamiento observado y la cobertura de las capacidades de detección.
 
 ---
 
-# Aplicación en un Entorno Empresarial
+## Aplicación en un entorno empresarial
 
 Las actividades desarrolladas representan funciones habituales de un **SOC Analyst** durante la gestión de incidentes, incluyendo:
 
@@ -171,9 +175,9 @@ Las actividades desarrolladas representan funciones habituales de un **SOC Analy
 
 ---
 
-# Competencias Desarrolladas
+## Competencias desarrolladas
 
-Al finalizar este laboratorio se fortalecieron las siguientes competencias:
+Competencias que aborda esta metodología:
 
 - Incident Response.
 - Análisis de incidentes.
@@ -184,7 +188,7 @@ Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
 ---
 
-# Lecciones Aprendidas
+## Lecciones aprendidas
 
 - La rapidez en la identificación mejora la capacidad de respuesta.
 - La correlación de múltiples fuentes proporciona mayor contexto para la investigación.
@@ -193,7 +197,7 @@ Al finalizar este laboratorio se fortalecieron las siguientes competencias:
 
 ---
 
-# Referencias
+## Referencias
 
 - Wazuh Documentation
 - MITRE ATT&CK

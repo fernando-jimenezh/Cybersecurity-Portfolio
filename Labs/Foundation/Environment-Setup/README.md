@@ -1,5 +1,7 @@
 # Foundation - Environment Setup
 
+[← Laboratorios](../../README.md)
+
 ## Objetivo
 
 Diseñar e implementar la infraestructura base del laboratorio de ciberseguridad que servirá como plataforma para desarrollar actividades de **Security Monitoring**, **Threat Hunting**, **Detection Engineering** e **Incident Response**.
@@ -8,7 +10,7 @@ El objetivo principal es disponer de un entorno controlado donde sea posible gen
 
 ---
 
-# Alcance
+## Alcance
 
 Este laboratorio contempla la construcción de la infraestructura inicial necesaria para el funcionamiento del entorno de prácticas.
 
@@ -25,7 +27,7 @@ Este laboratorio no contempla la instalación de Wazuh, la cual será documentad
 
 ---
 
-# Arquitectura
+## Arquitectura
 
 El laboratorio fue implementado utilizando **VirtualBox** como plataforma de virtualización.
 
@@ -40,11 +42,11 @@ La infraestructura inicial está compuesta por los siguientes equipos:
 
 ---
 
-# Topología de Red
+## Topología de red
 
 Se implementaron dos adaptadores de red por máquina virtual.
 
-## Adaptador 1
+### Adaptador 1
 
 - Tipo: NAT
 - Función: Acceso a Internet
@@ -58,7 +60,7 @@ Permite:
 
 ---
 
-## Adaptador 2
+### Adaptador 2
 
 - Tipo: Host-Only
 - Función: Red interna del laboratorio.
@@ -71,20 +73,20 @@ Características:
 
 ---
 
-# Tecnologías Utilizadas
+## Tecnologías utilizadas
 
-## Virtualización
+### Virtualización
 
 - VirtualBox
 
-## Sistemas Operativos
+### Sistemas operativos
 
 - Ubuntu Server
 - Ubuntu Desktop
 - Windows 11 Pro
 - Kali Linux
 
-## Administración
+### Administración
 
 - SSH
 - PowerShell
@@ -92,7 +94,7 @@ Características:
 
 ---
 
-# Requisitos
+## Requisitos
 
 Para la implementación del laboratorio se consideraron los siguientes recursos mínimos:
 
@@ -103,7 +105,7 @@ Para la implementación del laboratorio se consideraron los siguientes recursos 
 
 ---
 
-# Implementación
+## Implementación
 
 Durante la construcción del laboratorio se realizaron las siguientes actividades:
 
@@ -119,7 +121,7 @@ Durante la construcción del laboratorio se realizaron las siguientes actividade
 
 ---
 
-# Configuración
+## Configuración
 
 Cada máquina virtual fue configurada de acuerdo con su función dentro del laboratorio.
 
@@ -136,7 +138,7 @@ La configuración específica de cada servidor será documentada en los laborato
 
 ---
 
-# Validación
+## Validación
 
 Se realizaron pruebas para verificar:
 
@@ -150,7 +152,7 @@ Todas las pruebas fueron satisfactorias antes de continuar con la instalación d
 
 ---
 
-# Evidencias
+## Evidencias
 
 Durante este laboratorio se documentan las siguientes evidencias:
 
@@ -165,7 +167,7 @@ Las evidencias gráficas serán incorporadas conforme avance la documentación d
 
 ---
 
-# Detecciones Implementadas
+## Detecciones implementadas
 
 No aplica.
 
@@ -175,7 +177,7 @@ Las primeras detecciones serán implementadas durante los laboratorios de **Secu
 
 ---
 
-# Mapeo MITRE ATT&CK
+## Mapeo de MITRE ATT&CK
 
 No aplica.
 
@@ -183,7 +185,7 @@ Este laboratorio corresponde a la fase de construcción del entorno de trabajo.
 
 ---
 
-# Lecciones Aprendidas
+## Lecciones aprendidas
 
 - La planificación de la arquitectura simplifica la administración del laboratorio.
 - La separación de redes permite generar escenarios de prueba de forma segura.
@@ -192,7 +194,7 @@ Este laboratorio corresponde a la fase de construcción del entorno de trabajo.
 
 ---
 
-# Referencias
+## Referencias
 
 - VirtualBox Documentation
 - Ubuntu Documentation
