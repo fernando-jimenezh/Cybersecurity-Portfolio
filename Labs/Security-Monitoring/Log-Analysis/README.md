@@ -1,5 +1,7 @@
 # Security Monitoring — Log Analysis
 
+[← Laboratorios](../../README.md)
+
 ## Objetivo
 
 Analizar los eventos de seguridad recopilados por **Wazuh SIEM** para identificar comportamientos esperados y actividades potencialmente sospechosas, comprendiendo el flujo de la información desde su generación hasta su consulta en **Wazuh Dashboard**.
@@ -13,7 +15,7 @@ Este laboratorio contempla el análisis inicial de eventos provenientes de siste
 Incluye:
 
 - exploración de eventos;
-- identificación de fuentes de logs;
+- identificación de fuentes de registros;
 - análisis de alertas;
 - clasificación y priorización;
 - validación de información registrada;
@@ -87,7 +89,7 @@ Durante el laboratorio se realizaron las siguientes actividades:
 2. Revisión de eventos y alertas disponibles.
 3. Identificación de la fuente de cada evento.
 4. Validación del agente y endpoint de origen.
-5. Revisión de timestamps, severidad y campos técnicos.
+5. Revisión de marcas de tiempo, niveles de severidad y campos técnicos.
 6. Correlación básica con eventos relacionados.
 7. Clasificación inicial de la actividad observada.
 
@@ -111,12 +113,12 @@ Esta separación evita interpretar automáticamente cada evento como una amenaza
 
 Se verificó:
 
-- recepción de eventos Windows;
-- recepción de eventos Linux;
+- recepción de eventos de Windows;
+- recepción de eventos de Linux;
 - correcta indexación;
 - visualización desde el Dashboard;
 - asociación con el endpoint correspondiente;
-- consistencia de datos y timestamps.
+- coherencia de los datos y las marcas de tiempo.
 
 ---
 
@@ -129,14 +131,14 @@ Durante este laboratorio se documentan, cuando corresponde:
 - información del agente;
 - nivel de severidad;
 - fecha y hora;
-- fuente del log;
+- fuente del registro;
 - campos utilizados para contextualizar la actividad.
 
 ---
 
 ## Detecciones implementadas
 
-En esta etapa se analizó principalmente el contenido disponible mediante la configuración y reglas existentes de Wazuh. El desarrollo y validación específica de reglas se documenta en **Detection Engineering**.
+En esta etapa se analizó principalmente el contenido disponible mediante la configuración y reglas existentes de Wazuh. El desarrollo y la validación de reglas se documentan en **Detection Engineering**.
 
 ---
 
@@ -176,7 +178,7 @@ El análisis de logs constituye una actividad habitual de un **SOC Analyst** e i
 
 - Evento, alerta y hallazgo no son conceptos equivalentes.
 - Cada endpoint mantiene su propio Wazuh Agent.
-- La calidad del análisis depende de la calidad y contexto de la telemetría.
+- La calidad del análisis depende de la calidad y el contexto de la telemetría.
 - La correlación entre múltiples fuentes mejora la investigación.
 - Las conclusiones deben derivarse de evidencia y no únicamente de la severidad de una alerta.
 

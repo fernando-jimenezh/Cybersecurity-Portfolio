@@ -1,13 +1,13 @@
 # Knowledge Base
 
-Esta sección reúne únicamente documentación técnica relacionada con tecnologías, metodologías y conceptos utilizados de forma práctica dentro del laboratorio y de las investigaciones publicadas en este portafolio.
+Esta sección reúne fundamentos técnicos vinculados a los laboratorios, las investigaciones publicadas y las metodologías de desarrollo profesional del portafolio.
 
 > La Knowledge Base no pretende ser una enciclopedia general de ciberseguridad. Su función es documentar fundamentos que tengan relación directa con evidencia, casos o implementaciones realizadas.
 
 <p align="center">
   <a href="../README.md"><strong>← Portafolio</strong></a> ·
   <a href="../Projects/README.md"><strong>Investigaciones</strong></a> ·
-  <a href="../Labs/Foundation/Environment-Setup/README.md"><strong>Laboratorio</strong></a>
+  <a href="../Labs/README.md"><strong>Laboratorio</strong></a>
 </p>
 
 ---
@@ -17,8 +17,8 @@ Esta sección reúne únicamente documentación técnica relacionada con tecnolo
 ### SIEM & Security Monitoring
 
 - Arquitectura y operación de SIEM.
-- Ingesta y correlación de eventos.
-- Wazuh Manager, Indexer, Dashboard y Agents.
+- Recepción, indexación y correlación de eventos.
+- Wazuh Manager, Wazuh Indexer, Wazuh Dashboard y Wazuh Agent.
 - Rulesets, alertas y validación de detecciones.
 
 ### Windows Security
@@ -27,7 +27,7 @@ Esta sección reúne únicamente documentación técnica relacionada con tecnolo
 - Sysmon.
 - Process Creation.
 - PowerShell Logging.
-- Parent-child process relationships.
+- Relaciones entre procesos padre e hijo (parent-child process relationships).
 - Análisis de línea de comandos.
 
 ### Linux Security
@@ -47,10 +47,10 @@ Esta sección reúne únicamente documentación técnica relacionada con tecnolo
 
 ### Threat Hunting
 
-- Hunting basado en hipótesis.
-- Behavioral Analysis.
+- Threat Hunting basado en hipótesis.
+- Análisis de comportamiento (Behavioral Analysis).
 - Correlación de endpoint, usuario, procesos y comandos.
-- Hunting basado en MITRE ATT&CK.
+- Threat Hunting basado en MITRE ATT&CK.
 
 ### Networking & Infrastructure Security
 

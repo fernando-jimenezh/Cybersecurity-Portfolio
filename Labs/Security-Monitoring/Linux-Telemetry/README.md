@@ -1,5 +1,7 @@
 # Security Monitoring — Linux Telemetry
 
+[← Laboratorios](../../README.md)
+
 ## Objetivo
 
 Implementar y validar la recolección de telemetría en sistemas Linux mediante **Wazuh Agent**, **auditd**, **Syslog** y **systemd journal**, asegurando la disponibilidad de eventos para actividades de **Security Monitoring**, **Threat Hunting**, **Detection Engineering** e **Incident Response**.
@@ -45,7 +47,7 @@ Ubuntu
       Wazuh Dashboard
 ```
 
-La telemetría del endpoint es recopilada por Wazuh Agent y enviada a Wazuh Manager para su procesamiento. Posteriormente, los datos son almacenados e indexados en Wazuh Indexer y pueden ser consultados desde Wazuh Dashboard.
+La telemetría del endpoint es recopilada por Wazuh Agent y enviada a Wazuh Manager para su procesamiento. Los datos que se envían a Wazuh Indexer se almacenan e indexan para su consulta en Wazuh Dashboard.
 
 ---
 
@@ -78,7 +80,7 @@ Antes de iniciar este laboratorio se verificó:
 
 Las principales actividades realizadas fueron:
 
-1. Instalación del Wazuh Agent.
+1. Instalación de Wazuh Agent.
 2. Registro del endpoint Linux.
 3. Configuración de auditd.
 4. Validación de Syslog.
@@ -109,7 +111,7 @@ Se validó la disponibilidad de registros del sistema y su recolección según l
 
 ### systemd journal / journalctl
 
-El **systemd journal** actúa como fuente de registros para servicios administrados por systemd. `journalctl` se utilizó como herramienta de consulta y troubleshooting sobre esos registros.
+El **systemd journal** actúa como fuente de registros para servicios administrados por systemd. `journalctl` se utilizó como herramienta de consulta y diagnóstico de problemas sobre esos registros.
 
 ---
 
@@ -121,7 +123,7 @@ Se verificó:
 - comunicación con Wazuh Manager;
 - recepción de eventos;
 - visualización desde Wazuh Dashboard;
-- consistencia de timestamps;
+- coherencia de las marcas de tiempo;
 - disponibilidad de registros provenientes de las fuentes configuradas.
 
 ---
@@ -142,13 +144,13 @@ Las evidencias documentadas incluyen:
 
 ## Detecciones implementadas
 
-En esta etapa únicamente se valida la disponibilidad y calidad de la telemetría Linux. Las reglas y casos de detección se documentan en laboratorios posteriores.
+En esta etapa únicamente se valida la disponibilidad y calidad de la telemetría de Linux. Las reglas y casos de detección se documentan en laboratorios posteriores.
 
 ---
 
 ## Mapeo MITRE ATT&CK
 
-La telemetría Linux puede apoyar investigaciones relacionadas con tácticas y técnicas de **Execution**, **Persistence**, **Privilege Escalation**, **Defense Evasion** y **Discovery**. El mapeo específico se realiza únicamente cuando existe una actividad concreta y evidencia que lo justifique.
+La telemetría de Linux puede apoyar investigaciones relacionadas con tácticas y técnicas de **Execution**, **Persistence**, **Privilege Escalation**, **Defense Evasion** y **Discovery**. El mapeo específico se realiza únicamente cuando existe una actividad concreta y evidencia que lo justifique.
 
 ---
 
@@ -157,10 +159,10 @@ La telemetría Linux puede apoyar investigaciones relacionadas con tácticas y t
 Las actividades realizadas representan tareas habituales de un **SOC Analyst**, entre ellas:
 
 - supervisión de agentes;
-- verificación de fuentes de logs;
+- verificación de fuentes de registros;
 - validación de servicios críticos;
 - monitoreo de sistemas Linux;
-- troubleshooting de telemetría;
+- diagnóstico de problemas de telemetría;
 - preparación de evidencia para investigaciones.
 
 ---
@@ -171,9 +173,9 @@ Las actividades realizadas representan tareas habituales de un **SOC Analyst**, 
 - Configuración de auditd.
 - Gestión y análisis de Syslog.
 - Consulta de systemd journal mediante `journalctl`.
-- Validación de telemetría Linux.
-- Troubleshooting de agentes.
-- Security Monitoring sobre Linux.
+- Validación de telemetría de Linux.
+- Diagnóstico de problemas de los agentes.
+- Security Monitoring en Linux.
 
 ---
 
@@ -181,8 +183,8 @@ Las actividades realizadas representan tareas habituales de un **SOC Analyst**, 
 
 - La calidad de una investigación depende de la calidad de la telemetría disponible.
 - `journalctl` es una herramienta de consulta; la fuente de eventos es el systemd journal.
-- La validación temprana del agente y de los timestamps reduce errores posteriores.
-- Las distintas fuentes Linux deben analizarse de forma complementaria.
+- La validación temprana del agente y de las marcas de tiempo reduce errores posteriores.
+- Las distintas fuentes de Linux deben analizarse de forma complementaria.
 
 ---
 

@@ -1,5 +1,7 @@
 # Security Monitoring — Windows Telemetry
 
+[← Laboratorios](../../README.md)
+
 ## Objetivo
 
 Implementar y validar la recolección de eventos de seguridad en **Windows 11** mediante **Windows Event Logs**, **Sysmon** y **Wazuh Agent**, asegurando la disponibilidad de información para actividades de monitoreo, investigación y detección de amenazas.
@@ -8,7 +10,7 @@ Implementar y validar la recolección de eventos de seguridad en **Windows 11** 
 
 ## Alcance
 
-Este laboratorio contempla la configuración y validación de las principales fuentes de telemetría utilizadas durante actividades SOC en Windows.
+Este laboratorio contempla la configuración y validación de las principales fuentes de telemetría utilizadas durante actividades de un SOC en Windows.
 
 Incluye:
 
@@ -74,7 +76,7 @@ Antes de iniciar este laboratorio se verificó:
 
 Las actividades realizadas fueron:
 
-1. Instalación del Wazuh Agent.
+1. Instalación de Wazuh Agent.
 2. Instalación de Sysmon.
 3. Aplicación de la configuración de Sysmon.
 4. Configuración de Windows Event Logs relevantes.
@@ -95,7 +97,7 @@ Se monitorearon principalmente registros como:
 - Application;
 - canales adicionales cuando el escenario lo requería.
 
-Windows Event Logs proporcionan eventos de autenticación, cambios del sistema, instalación de servicios, tareas programadas y otras actividades registradas por Windows.
+Los registros de eventos de Windows (Windows Event Logs) proporcionan eventos de autenticación, cambios del sistema, instalación de servicios, tareas programadas y otras actividades registradas por Windows.
 
 ### Sysmon
 
@@ -106,7 +108,7 @@ Sysmon se utilizó para ampliar la visibilidad sobre actividades como:
 - creación o modificación de archivos según la configuración;
 - carga de imágenes/DLL;
 - cambios en el Registro;
-- otras categorías soportadas por la versión y configuración aplicada.
+- otras categorías compatibles por la versión y configuración aplicada.
 
 > La creación de servicios y de tareas programadas no corresponde a eventos específicos de Sysmon. Estas actividades se investigan principalmente mediante **Windows Event Logs** y la telemetría asociada a procesos, Registro u otras fuentes complementarias.
 
@@ -131,7 +133,7 @@ Se verificó:
 
 - estado del agente;
 - recepción de Windows Event Logs;
-- recepción de eventos Sysmon;
+- recepción de eventos de Sysmon;
 - procesamiento por Wazuh Manager;
 - visualización desde Wazuh Dashboard;
 - consistencia entre evento original y datos disponibles para investigación.
@@ -145,7 +147,7 @@ Las evidencias documentadas incluyen:
 - configuración del agente;
 - instalación y configuración de Sysmon;
 - eventos generados;
-- eventos Windows relevantes;
+- eventos relevantes de Windows;
 - capturas o registros del Dashboard;
 - validación de campos utilizados posteriormente en investigaciones.
 
