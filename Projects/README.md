@@ -1,6 +1,6 @@
 # Security Projects & Investigations
 
-Esta sección concentra investigaciones prácticas y proyectos técnicos desarrollados en un laboratorio Blue Team controlado. Cada escenario se documenta para demostrar capacidades reales, trazables y basadas en evidencia.
+Esta sección conserva las investigaciones defensivas y los proyectos de automatización desarrollados en un laboratorio controlado. Forma parte del portafolio de ingeniería de ciberseguridad.
 
 <p align="center">
   <a href="../README.md"><strong>← Portafolio</strong></a> ·
@@ -14,6 +14,8 @@ Esta sección concentra investigaciones prácticas y proyectos técnicos desarro
 ---
 
 ## Líneas de trabajo
+
+Para la organización transversal de evidencias de ingeniería, consulta [Security Engineering](../Security-Engineering/README.md). Los estudios de diseño y la metodología complementaria se documentan por separado en [Security Architecture](../Security-Architecture/README.md) y [GRC](../Governance-Risk-Compliance/README.md).
 
 ### AI Security Automation
 
@@ -68,6 +70,10 @@ Los prefijos representan distintas capas de análisis del mismo entorno:
 - **[CS-001 — PowerShell EncodedCommand](Case-Studies/CS-001-Investigation-PowerShell-EncodedCommand.md)**
 - **[CS-002 — Suspicious Command Prompt](Case-Studies/CS-002-Suspicious-Command-Prompt-Investigation.md)**
 - **[CS-003 — Windows Discovery](Case-Studies/CS-003-Windows-Discovery-Investigation.md)**
+
+## Linux Investigations
+
+[Índice metodológico de investigaciones Linux](Linux-Investigations/README.md). Aún no contiene casos individuales publicados.
 
 ## Windows Investigations
 

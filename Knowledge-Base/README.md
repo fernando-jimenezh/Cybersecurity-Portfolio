@@ -69,6 +69,13 @@ Un documento nuevo debe cumplir al menos una de estas condiciones:
 
 La prioridad seguirá siendo mantener una base pequeña, útil y verificable antes que publicar grandes volúmenes de teoría sin aplicación práctica.
 
+## Referencias de desarrollo profesional
+
+- [Security Architecture](../Security-Architecture/README.md): método de documentación de requisitos, decisiones y riesgos.
+- [GRC](../Governance-Risk-Compliance/README.md): trazabilidad de requisitos, controles y evidencia.
+
+Estas áreas complementan el conocimiento técnico; se distinguen de la evidencia de laboratorio y no acreditan certificaciones.
+
 ## Próxima evolución
 
 A medida que el portafolio crezca, esta sección podrá incorporar documentos independientes sobre temas como:
