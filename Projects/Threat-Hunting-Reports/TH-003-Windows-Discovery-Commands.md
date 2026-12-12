@@ -1,6 +1,8 @@
-# TH-003 - Threat Hunting: Windows Discovery Commands
+# TH-003 — Threat Hunting: Windows Discovery Commands
 
-## Executive Summary
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
+
+## Resumen ejecutivo
 
 Durante las actividades de Threat Hunting se investigó la ejecución de comandos nativos de reconocimiento en Windows, utilizando como punto de partida la ejecución de **whoami.exe** registrada por Sysmon.
 
@@ -10,13 +12,13 @@ La investigación confirmó que la actividad estuvo limitada al laboratorio y no
 
 ---
 
-# Objective
+## Objetivo
 
 Realizar una actividad de Threat Hunting sobre comandos de reconocimiento en Windows para identificar posibles patrones asociados a la fase de Discovery descrita por MITRE ATT&CK.
 
 ---
 
-# Hunting Hypothesis
+## Hipótesis de investigación
 
 Los atacantes suelen ejecutar comandos nativos de Windows para obtener información del sistema antes de realizar acciones posteriores.
 
@@ -26,22 +28,22 @@ Hipótesis:
 
 ---
 
-# Environment
+## Entorno
 
-| Component | Value |
+| Componente | Valor |
 |-----------|-------|
-| Operating System | Windows 11 |
+| Sistema operativo | Windows 11 |
 | SIEM | Wazuh 4.14.5 |
-| Telemetry | Sysmon |
-| Hypervisor | VirtualBox |
+| Telemetría | Sysmon |
+| Hipervisor | VirtualBox |
 
 ---
 
-# Investigation Methodology
+## Metodología de investigación
 
 La investigación comenzó a partir de la ejecución controlada de **whoami.exe**.
 
-Posteriormente se realizaron búsquedas para determinar:
+Posteriormente, se realizaron búsquedas para determinar:
 
 - Ejecuciones de whoami.
 - Procesos padre asociados.
@@ -51,9 +53,9 @@ Posteriormente se realizaron búsquedas para determinar:
 
 ---
 
-# Hunting Queries
+## Consultas de Threat Hunting
 
-## whoami Executions
+### Ejecuciones de whoami
 
 ```kql
 data.win.eventdata.image:*whoami.exe*
@@ -65,7 +67,7 @@ Resultado:
 
 ---
 
-## Parent Process
+### Proceso padre
 
 ```kql
 data.win.eventdata.parentImage:*cmd.exe*
@@ -77,7 +79,7 @@ Resultado:
 
 ---
 
-## Command Line
+### Línea de comandos
 
 ```kql
 data.win.eventdata.commandLine:whoami
@@ -89,7 +91,7 @@ Resultado:
 
 ---
 
-## User
+### Usuario
 
 ```kql
 data.win.eventdata.user:*
@@ -105,7 +107,7 @@ DESKTOP-7CLFI8R\lab
 
 ---
 
-## Endpoint
+### Endpoint
 
 ```kql
 agent.name:W11-Lab
@@ -117,7 +119,7 @@ La actividad quedó limitada al equipo de laboratorio.
 
 ---
 
-# Findings
+## Hallazgos
 
 La investigación permitió determinar que:
 
@@ -130,27 +132,27 @@ La investigación permitió determinar que:
 
 ---
 
-# Indicators Reviewed
+## Indicadores revisados
 
-## Process
+### Proceso
 
 ```
 whoami.exe
 ```
 
-## Parent Process
+### Proceso padre
 
 ```
 cmd.exe
 ```
 
-## User
+### Usuario
 
 ```
 DESKTOP-7CLFI8R\lab
 ```
 
-## Endpoint
+### Endpoint
 
 ```
 W11-Lab
@@ -158,7 +160,7 @@ W11-Lab
 
 ---
 
-# Threat Hunting Assessment
+## Evaluación de Threat Hunting
 
 La actividad corresponde a una prueba controlada del laboratorio.
 
@@ -168,15 +170,15 @@ La investigación no identificó evidencia suficiente para considerar la activid
 
 ---
 
-# MITRE ATT&CK
+## MITRE ATT&CK
 
-| Tactic | Technique |
+| Táctica | Técnica |
 |----------|-----------|
 | Discovery | T1033 – System Owner/User Discovery |
 
 ---
 
-# Recommendations
+## Recomendaciones
 
 - Correlacionar whoami con otros comandos de reconocimiento.
 - Revisar la secuencia completa de procesos padre e hijos.
@@ -186,7 +188,7 @@ La investigación no identificó evidencia suficiente para considerar la activid
 
 ---
 
-# Lessons Learned
+## Lecciones aprendidas
 
 - Una única herramienta de reconocimiento rara vez constituye evidencia suficiente de un compromiso.
 - Threat Hunting permite ampliar el contexto de una alerta individual.
@@ -195,7 +197,7 @@ La investigación no identificó evidencia suficiente para considerar la activid
 
 ---
 
-# Conclusion
+## Conclusión
 
 La actividad de Threat Hunting confirmó que la ejecución de **whoami.exe** correspondió a una acción aislada realizada dentro del laboratorio.
 
@@ -205,15 +207,15 @@ La investigación permitió validar la utilidad de Sysmon y Wazuh para identific
 
 ---
 
-# References
+## Referencias
 
 - Microsoft Sysmon
 - MITRE ATT&CK – T1033
 
 ---
 
-# Related Projects
+## Proyectos relacionados
 
-- WI-003 – whoami Enumeration
-- DR-003 – Detect whoami Enumeration
-- CS-003 – Windows Discovery Investigation
+- [WI-003 — whoami Enumeration](../Windows-Investigations/WI-003-whoami-Enumeration.md)
+- [DR-003 — Detect whoami Enumeration](../Detection-Rules/DR-003-Detect-whoami-Enumeration.md)
+- [CS-003 — Windows Discovery Investigation](../Case-Studies/CS-003-Windows-Discovery-Investigation.md)

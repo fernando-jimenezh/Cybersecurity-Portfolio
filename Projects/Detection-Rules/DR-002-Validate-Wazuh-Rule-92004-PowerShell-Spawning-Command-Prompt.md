@@ -1,4 +1,6 @@
-# DR-002 - Validate Wazuh Rule 92004 - PowerShell Spawning Command Prompt
+# DR-002 — Validate Wazuh Rule 92004 — PowerShell Spawning Command Prompt
+
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
 
 ## Executive Summary
 
@@ -8,7 +10,7 @@ The objective was to confirm the complete detection workflow, from Sysmon teleme
 
 ---
 
-# Objective
+## Objective
 
 Validate the native **Rule 92004** by confirming that:
 
@@ -20,7 +22,7 @@ Validate the native **Rule 92004** by confirming that:
 
 ---
 
-# Scenario
+## Scenario
 
 As part of the laboratory investigation, a PowerShell session was used to launch **cmd.exe**.
 
@@ -37,13 +39,13 @@ cmd.exe
 
 ---
 
-# Detection Goal
+## Detection Goal
 
 Validate that Wazuh detects Windows Command Prompt executions launched from PowerShell using its native detection content.
 
 ---
 
-# Architecture
+## Architecture
 
 ```text
 Windows 11
@@ -69,7 +71,7 @@ Security Alert
 
 ---
 
-# Technologies Used
+## Technologies Used
 
 - Wazuh 4.14.5
 - Windows 11
@@ -80,7 +82,7 @@ Security Alert
 
 ---
 
-# Evidence Analyzed
+## Evidence Analyzed
 
 The following Sysmon event was analyzed.
 
@@ -98,7 +100,7 @@ The event was successfully collected and processed by Wazuh.
 
 ---
 
-# Rule Processing Chain
+## Rule Processing Chain
 
 The investigation confirmed the following processing sequence inside the Wazuh Rules Engine.
 
@@ -127,7 +129,7 @@ This processing chain confirms that the alert is evaluated only after the event 
 
 ---
 
-# Rule Definition
+## Rule Definition
 
 The native detection is implemented in the official Wazuh ruleset.
 
@@ -157,7 +159,7 @@ The rule evaluates Sysmon Process Create events and detects command shell execut
 
 ---
 
-# Rule Logic
+## Rule Logic
 
 The detection is evaluated only after the event has been classified as **Sysmon Event ID 1**.
 
@@ -193,7 +195,7 @@ This validation confirms that native Wazuh detection already provides coverage f
 
 ---
 
-# Detection Validation
+## Detection Validation
 
 The investigation confirmed that:
 
@@ -205,7 +207,7 @@ The investigation confirmed that:
 
 ---
 
-# Technical Analysis
+## Technical Analysis
 
 PowerShell spawning **cmd.exe** is a parent-child relationship commonly observed during administrative activities.
 
@@ -217,7 +219,7 @@ The investigation confirmed that the observed execution corresponded to a contro
 
 ---
 
-# MITRE ATT&CK
+## MITRE ATT&CK
 
 | Tactic | Technique |
 |----------|-----------|
@@ -225,7 +227,7 @@ The investigation confirmed that the observed execution corresponded to a contro
 
 ---
 
-# Lessons Learned
+## Lessons Learned
 
 - Parent-child process relationships provide valuable context during investigations.
 - Native Wazuh rules already cover many common attack techniques.
@@ -235,7 +237,7 @@ The investigation confirmed that the observed execution corresponded to a contro
 
 ---
 
-# Conclusion
+## Conclusion
 
 The validation confirmed that Wazuh provides native detection for command shell executions initiated by PowerShell through Rule **92004**.
 
@@ -245,8 +247,8 @@ This project reinforces the importance of validating existing SIEM capabilities 
 
 ---
 
-# Related Projects
+## Related Projects
 
-- WI-002 – cmd.exe Execution
-- TH-002 – LOLBins Activity
-- CS-002 – Suspicious Command Prompt Investigation
+- [WI-002 — cmd.exe Execution](../Windows-Investigations/WI-002-cmd-Execution.md)
+- [TH-002 — LOLBins Activity](../Threat-Hunting-Reports/TH-002-LOLBins-Activity.md)
+- [CS-002 — Suspicious Command Prompt Investigation](../Case-Studies/CS-002-Suspicious-Command-Prompt-Investigation.md)

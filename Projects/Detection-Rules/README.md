@@ -1,16 +1,24 @@
 # Detection Rules
 
+[← Proyectos](../README.md)
+
 ## Descripción
 
 La carpeta **Detection Rules** reúne las reglas de detección desarrolladas y validadas durante la operación del laboratorio de ciberseguridad.
 
 Cada regla documenta el proceso seguido para detectar una técnica, comportamiento o actividad específica utilizando **Wazuh SIEM** como plataforma principal de monitoreo.
 
-El propósito de esta sección es demostrar la capacidad para diseñar, validar y mejorar mecanismos de detección basados en la telemetría disponible y alineados con el framework **MITRE ATT&CK**.
+El propósito de esta sección es demostrar la capacidad para diseñar, validar y mejorar mecanismos de detección basados en la telemetría disponible y alineados con el marco **MITRE ATT&CK**.
 
 ---
 
-# Objetivos
+## Documentos publicados
+
+- [DR 001 Validate Wazuh Rule 92057 PowerShell EncodedCommand](DR-001-Validate-Wazuh-Rule-92057-PowerShell-EncodedCommand.md).
+- [DR 002 Validate Wazuh Rule 92004 PowerShell Spawning Command Prompt](DR-002-Validate-Wazuh-Rule-92004-PowerShell-Spawning-Command-Prompt.md).
+- [DR 003 Detect whoami Enumeration](DR-003-Detect-whoami-Enumeration.md).
+
+## Objetivos
 
 Esta sección tiene como finalidad:
 
@@ -23,7 +31,7 @@ Esta sección tiene como finalidad:
 
 ---
 
-# Alcance
+## Alcance
 
 Las reglas desarrolladas podrán orientarse a detectar actividades relacionadas con:
 
@@ -46,11 +54,11 @@ Cada regla será documentada de forma independiente.
 
 ---
 
-# Metodología
+## Metodología
 
 Todas las reglas seguirán una metodología uniforme que facilite su desarrollo, validación y mantenimiento.
 
-## Estructura
+### Estructura
 
 Cada regla incluirá como mínimo:
 
@@ -61,12 +69,12 @@ Cada regla incluirá como mínimo:
 - Validación.
 - Resultado.
 - Mapeo MITRE ATT&CK.
-- Competencias Desarrolladas.
-- Lecciones Aprendidas.
+- Competencias desarrolladas.
+- Lecciones aprendidas.
 
 ---
 
-# Tecnologías Utilizadas
+## Tecnologías utilizadas
 
 Las reglas podrán utilizar información proveniente de:
 
@@ -79,7 +87,7 @@ Las reglas podrán utilizar información proveniente de:
 
 ---
 
-# Validación
+## Validación
 
 Cada regla será validada mediante pruebas realizadas dentro del laboratorio.
 
@@ -94,7 +102,7 @@ Las validaciones permitirán comprobar:
 
 ---
 
-# Tipos de Reglas
+## Tipos de reglas
 
 Algunos ejemplos de reglas que formarán parte de esta sección son:
 
@@ -112,6 +120,6 @@ Cada regla será desarrollada y documentada de forma independiente.
 
 ---
 
-# Objetivo del Portafolio
+## Objetivo del portafolio
 
 Las reglas documentadas en esta sección representan la evolución de las capacidades de detección implementadas durante el desarrollo del laboratorio, demostrando experiencia en el diseño, validación y mejora continua de mecanismos de detección para entornos **Blue Team**.

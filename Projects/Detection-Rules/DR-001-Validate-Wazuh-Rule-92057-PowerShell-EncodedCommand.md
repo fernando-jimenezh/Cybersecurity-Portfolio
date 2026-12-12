@@ -1,5 +1,7 @@
 # DR-001 — Validate Wazuh Rule 92057 — PowerShell EncodedCommand
 
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
+
 ## Resumen ejecutivo
 
 Este proyecto valida la regla nativa **Wazuh Rule 92057**, orientada a detectar ejecuciones de **PowerShell** en las que un proceso `powershell.exe` inicia otro proceso PowerShell utilizando `-EncodedCommand` o abreviaciones compatibles con la lógica de la regla.
@@ -202,6 +204,6 @@ El escenario completo queda documentado de forma coherente mediante tres pruebas
 
 ## Proyectos relacionados
 
-- **WI-001** — PowerShell EncodedCommand.
-- **TH-001** — Threat Hunting: PowerShell EncodedCommand.
-- **CS-001** — PowerShell EncodedCommand Investigation.
+- [WI-001 — PowerShell EncodedCommand](../Windows-Investigations/WI-001-PowerShell-EncodedCommand.md).
+- [TH-001 — Threat Hunting: PowerShell EncodedCommand](../Threat-Hunting-Reports/TH-001-PowerShell-EncodedCommand.md).
+- [CS-001 — PowerShell EncodedCommand Investigation](../Case-Studies/CS-001-Investigation-PowerShell-EncodedCommand.md).

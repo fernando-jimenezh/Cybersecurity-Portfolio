@@ -1,5 +1,7 @@
 # TH-001 — Threat Hunting: PowerShell EncodedCommand
 
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
+
 ## Resumen ejecutivo
 
 Durante las actividades de **Threat Hunting** se investigaron ejecuciones de **PowerShell** que utilizaron el parámetro `-EncodedCommand` dentro de un laboratorio controlado.
@@ -67,7 +69,7 @@ La investigación amplió el análisis desde la evidencia inicial para revisar:
 
 ---
 
-## Hunting Queries
+## Consultas de Threat Hunting
 
 ### Ejecuciones con EncodedCommand
 
@@ -219,6 +221,6 @@ El ejercicio demuestra la utilidad conjunta de **Sysmon**, **Wazuh**, **Detectio
 
 ## Proyectos relacionados
 
-- **WI-001** — PowerShell EncodedCommand.
-- **DR-001** — Validate Wazuh Rule 92057.
-- **CS-001** — PowerShell EncodedCommand Investigation.
+- [WI-001 — PowerShell EncodedCommand](../Windows-Investigations/WI-001-PowerShell-EncodedCommand.md).
+- [DR-001 — Validate Wazuh Rule 92057](../Detection-Rules/DR-001-Validate-Wazuh-Rule-92057-PowerShell-EncodedCommand.md).
+- [CS-001 — PowerShell EncodedCommand Investigation](../Case-Studies/CS-001-Investigation-PowerShell-EncodedCommand.md).

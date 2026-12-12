@@ -1,4 +1,6 @@
-# TH-002 - Threat Hunting: LOLBins Activity (PowerShell spawning cmd.exe)
+# TH-002 — Threat Hunting: LOLBins Activity (PowerShell spawning cmd.exe)
+
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
 
 ## Executive Summary
 
@@ -10,13 +12,13 @@ The results confirmed that the observed behavior corresponded to a controlled la
 
 ---
 
-# Objective
+## Objective
 
 Determine whether PowerShell spawning **cmd.exe** represents isolated administrative activity or a potential attack pattern requiring escalation.
 
 ---
 
-# Hunting Hypothesis
+## Hunting Hypothesis
 
 Attackers frequently abuse LOLBins (Living Off the Land Binaries) such as **cmd.exe** and **PowerShell** to execute commands while blending into legitimate operating system activity.
 
@@ -26,7 +28,7 @@ Hypothesis:
 
 ---
 
-# Environment
+## Environment
 
 | Component | Value |
 |-----------|-------|
@@ -37,7 +39,7 @@ Hypothesis:
 
 ---
 
-# Investigation Methodology
+## Investigation Methodology
 
 The investigation expanded from the original alert to determine:
 
@@ -50,9 +52,9 @@ The investigation expanded from the original alert to determine:
 
 ---
 
-# Hunting Queries
+## Hunting Queries
 
-## All cmd.exe executions
+### All cmd.exe executions
 
 ```kql
 data.win.eventdata.image:*cmd.exe*
@@ -64,7 +66,7 @@ Result
 
 ---
 
-## cmd.exe launched by PowerShell
+### cmd.exe launched by PowerShell
 
 ```kql
 data.win.eventdata.parentImage:*powershell.exe* AND data.win.eventdata.image:*cmd.exe*
@@ -76,7 +78,7 @@ Result
 
 ---
 
-## Native Detection Rule
+### Native Detection Rule
 
 ```kql
 rule.id:92004
@@ -88,7 +90,7 @@ Result
 
 ---
 
-## PowerShell activity
+### PowerShell activity
 
 ```kql
 data.win.eventdata.image:*powershell.exe*
@@ -100,7 +102,7 @@ Result
 
 ---
 
-## Users
+### Users
 
 ```kql
 data.win.eventdata.user:*
@@ -114,7 +116,7 @@ DESKTOP-7CLFI8R\lab
 
 ---
 
-## Endpoint
+### Endpoint
 
 ```kql
 agent.name:W11-Lab
@@ -126,7 +128,7 @@ Result
 
 ---
 
-# Findings
+## Findings
 
 The investigation identified:
 
@@ -142,33 +144,33 @@ The behavior remained isolated within the laboratory.
 
 ---
 
-# Indicators Reviewed
+## Indicators Reviewed
 
-## Process
+### Process
 
 ```
 cmd.exe
 ```
 
-## Parent Process
+### Parent Process
 
 ```
 powershell.exe
 ```
 
-## Detection Rule
+### Detection Rule
 
 ```
 92004
 ```
 
-## User
+### User
 
 ```
 DESKTOP-7CLFI8R\lab
 ```
 
-## Host
+### Host
 
 ```
 W11-Lab
@@ -176,7 +178,7 @@ W11-Lab
 
 ---
 
-# Technical Analysis
+## Technical Analysis
 
 The investigation focused on the relationship between PowerShell and cmd.exe, a common parent-child process combination frequently abused by attackers during post-exploitation activities.
 
@@ -195,7 +197,7 @@ No additional suspicious process chains or repeated executions were identified.
 
 ---
 
-# Threat Hunting Assessment
+## Threat Hunting Assessment
 
 Based on the available telemetry:
 
@@ -208,7 +210,7 @@ The evidence supports classifying the activity as an expected laboratory simulat
 
 ---
 
-# MITRE ATT&CK
+## MITRE ATT&CK
 
 | Tactic | Technique |
 |----------|-----------|
@@ -216,7 +218,7 @@ The evidence supports classifying the activity as an expected laboratory simulat
 
 ---
 
-# Lessons Learned
+## Lessons Learned
 
 - Parent-child process relationships provide valuable context during investigations.
 - LOLBins should always be analyzed within their execution context.
@@ -225,7 +227,7 @@ The evidence supports classifying the activity as an expected laboratory simulat
 
 ---
 
-# Recommendations
+## Recommendations
 
 - Continue monitoring PowerShell spawning LOLBins.
 - Correlate process execution with network connections.
@@ -235,7 +237,7 @@ The evidence supports classifying the activity as an expected laboratory simulat
 
 ---
 
-# Conclusion
+## Conclusion
 
 The threat hunting activity confirmed that the observed execution of cmd.exe launched by PowerShell corresponded to a controlled laboratory exercise.
 
@@ -245,8 +247,8 @@ The investigation demonstrates how a single alert can be expanded into a broader
 
 ---
 
-# Related Projects
+## Related Projects
 
-- WI-002 – cmd.exe Execution
-- DR-002 – Validate Wazuh Rule 92004
-- CS-002 – Suspicious Command Prompt Investigation
+- [WI-002 — cmd.exe Execution](../Windows-Investigations/WI-002-cmd-Execution.md)
+- [DR-002 — Validate Wazuh Rule 92004](../Detection-Rules/DR-002-Validate-Wazuh-Rule-92004-PowerShell-Spawning-Command-Prompt.md)
+- [CS-002 — Suspicious Command Prompt Investigation](../Case-Studies/CS-002-Suspicious-Command-Prompt-Investigation.md)

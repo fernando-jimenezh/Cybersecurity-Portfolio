@@ -1,22 +1,24 @@
-# DR-003 - Detect whoami Enumeration
+# DR-003 — Detect whoami Enumeration
 
-## Executive Summary
+[← Proyectos](../README.md) · [Índice de la sección](README.md)
+
+## Resumen ejecutivo
 
 Durante la revisión del ruleset nativo de Wazuh se evaluó la capacidad de detección para la ejecución de **whoami.exe**, un comando nativo de Windows ampliamente utilizado durante la fase de reconocimiento (Discovery).
 
-La investigación confirmó que, aunque Wazuh implementa cobertura para la técnica **MITRE ATT&CK T1033 (System Owner/User Discovery)** en escenarios específicos, no existe una regla nativa que detecte la ejecución de **whoami.exe** registrada por Sysmon Event ID 1.
+La investigación confirmó que, aunque Wazuh implementa cobertura para la técnica **MITRE ATT&CK T1033 (System Owner/User Discovery)** en escenarios específicos, no se identificó una regla nativa que detecte la ejecución de **whoami.exe** registrada por Sysmon Event ID 1.
 
 Como resultado, se diseñó e implementó una regla personalizada para complementar la cobertura de detección del SIEM.
 
 ---
 
-# Objective
+## Objetivo
 
 Validar si Wazuh detecta de forma nativa la ejecución de **whoami.exe** y, en caso contrario, desarrollar una regla personalizada para cubrir esta brecha de detección.
 
 ---
 
-# Scenario
+## Escenario
 
 Durante el laboratorio se ejecutó el siguiente comando desde una consola CMD:
 
@@ -28,26 +30,26 @@ La ejecución fue registrada por Sysmon como **Process Create (Event ID 1)** y p
 
 ---
 
-# Environment
+## Entorno
 
-| Component | Value |
+| Componente | Valor |
 |-----------|-------|
-| Operating System | Windows 11 |
+| Sistema operativo | Windows 11 |
 | SIEM | Wazuh 4.14.5 |
-| Telemetry | Sysmon |
-| Hypervisor | VirtualBox |
+| Telemetría | Sysmon |
+| Hipervisor | VirtualBox |
 
 ---
 
-# Evidence
+## Evidencia
 
-## Command Executed
+### Comando ejecutado
 
 ```cmd
 whoami
 ```
 
-## Sysmon Event
+### Evento de Sysmon
 
 | Field | Value |
 |--------|-------|
@@ -60,13 +62,13 @@ whoami
 
 ---
 
-# Native Rule Analysis
+## Análisis de reglas nativas
 
 Como parte de la investigación se revisó el ruleset oficial de Wazuh utilizando búsquedas directas sobre los archivos de reglas.
 
 Se confirmó que:
 
-- No existe una regla específica para **whoami.exe**.
+- No se identificó una regla específica para **whoami.exe** en el ruleset revisado.
 - La técnica **T1033** sí está implementada para otros escenarios.
 - Las reglas existentes están orientadas a herramientas como **qwinsta** y determinadas actividades realizadas desde PowerShell.
 
@@ -74,7 +76,7 @@ La evidencia permitió concluir que la ejecución de **whoami.exe** mediante Sys
 
 ---
 
-# Detection Gap
+## Brecha de detección
 
 La investigación identificó una brecha de detección:
 
@@ -87,7 +89,7 @@ Esta situación justifica la implementación de una regla personalizada para mej
 
 ---
 
-# Custom Rule Design
+## Diseño de regla personalizada
 
 Se desarrolló una regla personalizada orientada a detectar la ejecución de **whoami.exe** iniciada desde **cmd.exe**.
 
@@ -100,7 +102,7 @@ La regla considera:
 
 ---
 
-# Validation
+## Validación
 
 La regla personalizada fue incorporada al entorno de laboratorio y validada mediante una nueva ejecución controlada del comando:
 
@@ -119,19 +121,19 @@ La validación confirmó que la regla complementa la cobertura nativa del SIEM p
 
 ---
 
-# Results
+## Resultados
 
 La validación permitió confirmar que:
 
 - Sysmon registró correctamente la ejecución.
 - Wazuh recibió el evento.
-- No existe una regla nativa específica para whoami.exe.
-- La regla personalizada permitió detectar exitosamente la actividad.
+- No se identificó una regla nativa específica para whoami.exe en el ruleset revisado.
+- La regla personalizada permitió detectar correctamente la actividad.
 - Se amplió la cobertura para actividades de Discovery.
 
 ---
 
-# Technical Analysis
+## Análisis técnico
 
 Aunque **whoami.exe** es una herramienta administrativa legítima, también es utilizada frecuentemente por atacantes durante la fase inicial de reconocimiento para identificar el usuario actualmente autenticado.
 
@@ -147,15 +149,15 @@ La incorporación de una regla personalizada permite aumentar la visibilidad sob
 
 ---
 
-# MITRE ATT&CK
+## MITRE ATT&CK
 
-| Tactic | Technique |
+| Táctica | Técnica |
 |----------|-----------|
 | Discovery | T1033 – System Owner/User Discovery |
 
 ---
 
-# Lessons Learned
+## Lecciones aprendidas
 
 - No todas las técnicas MITRE cuentan con cobertura completa en el ruleset nativo.
 - La revisión del contenido oficial permite identificar brechas de detección.
@@ -165,9 +167,9 @@ La incorporación de una regla personalizada permite aumentar la visibilidad sob
 
 ---
 
-# Conclusion
+## Conclusión
 
-La investigación confirmó que la ejecución de **whoami.exe** no genera una detección específica dentro del ruleset nativo de Wazuh, a pesar de corresponder a una técnica de Discovery ampliamente utilizada.
+La investigación confirmó que la ejecución de **whoami.exe** no genera una detección específica en el ruleset de Wazuh 4.14.5 revisado, a pesar de corresponder a una técnica de Discovery ampliamente utilizada.
 
 La implementación de una regla personalizada permitió complementar esta cobertura y mejorar la capacidad de detección del laboratorio.
 
@@ -175,7 +177,7 @@ Este proyecto reforzó conocimientos relacionados con Detection Engineering, an�
 
 ---
 
-# References
+## Referencias
 
 - Microsoft Sysmon
 - Wazuh Ruleset
@@ -183,8 +185,8 @@ Este proyecto reforzó conocimientos relacionados con Detection Engineering, an�
 
 ---
 
-# Related Projects
+## Proyectos relacionados
 
-- WI-003 – whoami Enumeration
-- TH-003 – Windows Discovery Commands
-- CS-003 – Windows Discovery Investigation
+- [WI-003 — whoami Enumeration](../Windows-Investigations/WI-003-whoami-Enumeration.md)
+- [TH-003 — Windows Discovery Commands](../Threat-Hunting-Reports/TH-003-Windows-Discovery-Commands.md)
+- [CS-003 — Windows Discovery Investigation](../Case-Studies/CS-003-Windows-Discovery-Investigation.md)
